@@ -1,0 +1,14 @@
+{
+  "name": "purvaj-leads-crm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency multi-website Lead CRM API and mobile-first PWA for Purvaj Services (usable as a mini-SaaS across multiple websites).",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  }
+}

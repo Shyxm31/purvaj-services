@@ -1,0 +1,18 @@
+name: PurvajCRM
+options:
+  bundleIdPrefix: com.purvajservices
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PurvajCRM:
+    type: application
+    platform: iOS
+    sources:
+      - PurvajCRM
+    info:
+      path: PurvajCRM/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.purvajservices.crm
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.9"

@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+crm/.env
+crm/app/supabase-config.js
+
+# Local database
+crm/data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Build & deploy output
+dist/
+node_modules/
+
+# OS & IDE files
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Native Android build artifacts & signing keys
+native/android/local.properties
+native/android/.gradle/
+native/android/.kotlin/
+native/android/.idea/
+native/android/build/
+native/android/app/build/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Native iOS build artifacts
+native/ios/build/
+native/ios/*.xcodeproj/xcuserdata/

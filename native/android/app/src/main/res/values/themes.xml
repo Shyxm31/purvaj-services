@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.PurvajCRM" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1E242B</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+</resources>

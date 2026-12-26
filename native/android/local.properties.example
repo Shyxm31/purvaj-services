@@ -1,0 +1,2 @@
+# Copy to native/android/local.properties and update to your Android SDK location.
+sdk.dir=/path/to/your/Android/sdk

@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1E242B">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Purvaj CRM">
+  <title>Purvaj Leads CRM — Client Requests</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="../assets/brand/icon-192.png">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css?v=5">
+</head>
+<body>
+  <!-- AUTH VIEW (First-Time Setup or Sign In) -->
+  <main id="authView" class="auth-shell hidden">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <img src="../assets/brand/icon-192.png" alt="Purvaj Logo" class="auth-logo">
+        <div>
+          <h1>Purvaj Leads CRM</h1>
+          <p id="authSubtitle">Multi-Site Client Request Console</p>
+        </div>
+      </div>
+
+      <div id="authModeNote" class="auth-note hidden"></div>
+
+      <form id="authForm" class="stack-md" novalidate>
+        <div id="setupFields" class="stack-md hidden">
+          <label class="field">
+            <span>Owner Name</span>
+            <input type="text" id="authName" placeholder="e.g., Purvaj Owner" autocomplete="name">
+          </label>
+          <label class="field">
+            <span>Business / Workspace Name</span>
+            <input type="text" id="authWorkspace" placeholder="e.g., Purvaj Services" value="Purvaj Services">
+          </label>
+        </div>
+
+        <label class="field" id="authEmailField">
+          <span>Email Address</span>
+          <input type="email" id="authEmail" required placeholder="you@example.com" autocomplete="email">
+        </label>
+
+        <label class="field" id="authPasswordField">
+          <span id="authPasswordLabel">Password</span>
+          <input type="password" id="authPassword" required placeholder="At least 8 characters" autocomplete="current-password">
+        </label>
+
+        <div id="resetFields" class="stack-md hidden">
+          <label class="field">
+            <span>6-Digit Reset Code</span>
+            <input type="text" id="authResetCode" inputmode="numeric" maxlength="6" placeholder="123456" autocomplete="one-time-code">
+          </label>
+          <label class="field">
+            <span>New Password</span>
+            <input type="password" id="authNewPassword" placeholder="At least 8 characters" autocomplete="new-password">
+          </label>
+          <label class="field">
+            <span>Confirm New Password</span>
+            <input type="password" id="authConfirmPassword" placeholder="Re-enter new password" autocomplete="new-password">
+          </label>
+        </div>
+
+        <div id="authError" class="alert-error hidden" role="alert"></div>
+        <div id="authSuccess" class="auth-note hidden" role="status"></div>
+
+        <button type="submit" id="authSubmitBtn" class="btn btn-primary btn-block">Sign In</button>
+      </form>
+
+      <div id="authForgotRow" class="auth-switch">
+        <button type="button" id="authForgotBtn" class="btn-link">Forgot password?</button>
+      </div>
+
+      <div id="authSwitchRow" class="auth-switch hidden">
+        <button type="button" id="authToggleBtn" class="btn-link">Need a workspace? Create account</button>
+      </div>
+
+      <a href="../" class="auth-back">&larr; Back to Purvaj Website</a>
+    </div>
+  </main>
+
+  <!-- AUTHENTICATED APP SHELL -->
+  <div id="appShell" class="app-shell hidden">
+    <!-- Top App Bar -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-row">
+          <img src="../assets/brand/icon-192.png" alt="Purvaj" class="topbar-logo">
+          <div class="brand-meta">
+            <strong id="workspaceTitle">Purvaj Services</strong>
+            <span id="liveIndicator" class="live-pill">
+              <i class="live-dot"></i> Live sync
+            </span>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" id="refreshBtn" class="icon-btn" title="Refresh leads" aria-label="Refresh leads">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+          </button>
+          <a href="/api/v1/leads/export.csv" id="exportCsvBtn" class="icon-btn hide-xs" title="Export CSV" aria-label="Export CSV">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <!-- TAB 1: LEADS INBOX -->
+      <section id="tab-leads" class="tab-view active">
+        <!-- KPI Summary Row -->
+        <div class="kpi-grid">
+          <div class="kpi-card kpi-accent">
+            <span class="kpi-label">New</span>
+            <strong id="kpiNew" class="kpi-value">0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Today</span>
+            <strong id="kpiToday" class="kpi-value">0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Site Visits</span>
+            <strong id="kpiVisits" class="kpi-value">0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Total</span>
+            <strong id="kpiTotal" class="kpi-value">0</strong>
+          </div>
+        </div>
+
+        <!-- Search & Status Filters -->
+        <div class="filter-bar">
+          <div class="search-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="searchInput" placeholder="Search name, phone, area, ref...">
+          </div>
+          <div class="status-chips" id="statusFilterChips">
+            <button type="button" class="chip active" data-status="">All</button>
+            <button type="button" class="chip" data-status="new">New</button>
+            <button type="button" class="chip" data-status="contacted">Contacted</button>
+            <button type="button" class="chip" data-status="site_visit">Site Visit</button>
+            <button type="button" class="chip" data-status="quoted">Quoted</button>
+            <button type="button" class="chip" data-status="won">Won</button>
+            <button type="button" class="chip" data-status="lost">Lost</button>
+          </div>
+        </div>
+
+        <div id="leadsList" class="leads-list"></div>
+        <div id="leadsEmpty" class="empty-state hidden">
+          <div class="empty-icon">📬</div>
+          <h3>No client requests yet</h3>
+          <p>When a visitor submits the form on your Purvaj website, their details will appear here automatically.</p>
+          <button type="button" class="btn btn-secondary" id="emptyTestSiteBtn">Open Website Form</button>
+        </div>
+      </section>
+
+      <!-- TAB 2: LABOUR LOG (DAILY ATTENDANCE & WAGES) -->
+      <section id="tab-labour" class="tab-view">
+        <div class="section-head">
+          <div>
+            <h2>Labour Log</h2>
+            <p class="muted">Track daily wages, work site, day/night shift, advances &amp; payouts.</p>
+          </div>
+          <div class="row-actions">
+            <a href="/api/v1/labour-logs/export.csv" id="labourExportBtn" class="btn btn-secondary btn-sm hide-xs">CSV</a>
+            <button type="button" id="openAddLabourBtn" class="btn btn-primary btn-sm">+ Log Labour</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card kpi-accent">
+            <span class="kpi-label">Balance Due</span>
+            <strong id="labKpiDue" class="kpi-value">&#8377;0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Total Wage</span>
+            <strong id="labKpiWage" class="kpi-value">&#8377;0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Day / Night</span>
+            <strong id="labKpiShift" class="kpi-value">0 / 0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Advances</span>
+            <strong id="labKpiAdv" class="kpi-value">&#8377;0</strong>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="two-col">
+            <input type="search" id="labSearchInput" placeholder="Search worker or site..." class="plain-input">
+            <input type="date" id="labDateFilter" class="plain-input">
+          </div>
+          <div class="status-chips" id="labShiftChips">
+            <button type="button" class="chip active" data-shift="">All Shifts</button>
+            <button type="button" class="chip" data-shift="day">Day Shift</button>
+            <button type="button" class="chip" data-shift="night">Night Shift</button>
+            <button type="button" class="chip" data-shift="both">Both</button>
+          </div>
+          <div class="status-chips" id="labPayChips">
+            <button type="button" class="chip active" data-pay="">All Pay</button>
+            <button type="button" class="chip" data-pay="unpaid">Unpaid</button>
+            <button type="button" class="chip" data-pay="partial">Partial</button>
+            <button type="button" class="chip" data-pay="paid">Paid</button>
+          </div>
+        </div>
+
+        <div id="labourList" class="leads-list"></div>
+        <div id="labourEmpty" class="empty-state hidden">
+          <div class="empty-icon">👷</div>
+          <h3>No labour entries yet</h3>
+          <p>Tap &ldquo;+ Log Labour&rdquo; to record a worker&rsquo;s shift, work site, daily wage, and advance paid.</p>
+        </div>
+
+        <div class="settings-card" style="margin-top:16px">
+          <div class="row-between">
+            <h3>Saved Workers Roster</h3>
+            <button type="button" id="openAddWorkerBtn" class="btn btn-secondary btn-sm">+ Add Worker</button>
+          </div>
+          <div id="workersList" class="notes-list"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: SETTINGS & PHONE INSTALL -->
+      <section id="tab-settings" class="tab-view">
+        <div class="section-head">
+          <div>
+            <h2>App &amp; Account</h2>
+            <p class="muted">Install on your phone home screen and manage alerts.</p>
+          </div>
+        </div>
+
+        <div class="settings-card">
+          <h3>Install as Phone App</h3>
+          <p class="muted">Add Purvaj CRM directly to your phone home screen for one-tap access like a native app.</p>
+          <div id="installActionWrap" class="stack-sm">
+            <button type="button" id="installPwaBtn" class="btn btn-primary hidden">Install App on This Device</button>
+            <ul class="mini-steps">
+              <li><strong>Android (Chrome):</strong> Tap menu (&#8942;) &rarr; <em>Add to Home screen</em> / <em>Install app</em>.</li>
+              <li><strong>iPhone (Safari):</strong> Tap Share &rarr; <em>Add to Home Screen</em>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="settings-card">
+          <h3>Live Browser Notifications</h3>
+          <p class="muted">Get an instant alert banner when a new client request arrives while the app is open.</p>
+          <div class="row-between">
+            <span id="notifStatusText" class="badge">Checking...</span>
+            <button type="button" id="enableNotifBtn" class="btn btn-secondary btn-sm">Enable Alerts</button>
+          </div>
+        </div>
+
+        <div class="settings-card">
+          <h3>Change Password</h3>
+          <form id="changePwForm" class="stack-sm">
+            <label class="field">
+              <span>Current Password</span>
+              <input type="password" id="cpCurrent" required autocomplete="current-password">
+            </label>
+            <label class="field">
+              <span>New Password</span>
+              <input type="password" id="cpNew" required placeholder="At least 8 characters" autocomplete="new-password">
+            </label>
+            <div id="cpError" class="alert-error hidden"></div>
+            <button type="submit" class="btn btn-primary btn-sm" style="align-self:flex-start">Update Password</button>
+          </form>
+        </div>
+
+        <div class="settings-card">
+          <h3>Account</h3>
+          <div class="profile-summary">
+            <strong id="profileName">-</strong>
+            <span id="profileEmail" class="muted">-</span>
+            <span id="profileWorkspace" class="badge badge-bronze">-</span>
+          </div>
+          <div class="settings-actions">
+            <a href="/api/v1/leads/export.csv" class="btn btn-secondary btn-sm">Export All Leads (CSV)</a>
+            <button type="button" id="logoutBtn" class="btn btn-danger btn-sm">Sign Out</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom App Navigation (Mobile-First) -->
+    <nav class="bottom-nav" aria-label="CRM Navigation">
+      <button type="button" class="bnav-item active" data-tab="leads">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span>Leads</span>
+        <b id="navNewBadge" class="bnav-badge hidden">0</b>
+      </button>
+      <button type="button" class="bnav-item" data-tab="labour">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span>Labour</span>
+      </button>
+      <button type="button" class="bnav-item" data-tab="settings">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>App</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- LEAD DETAIL BOTTOM SHEET / MODAL -->
+  <div id="leadModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="ldName">
+    <div class="sheet-card">
+      <div class="sheet-head">
+        <div>
+          <span id="ldRef" class="badge badge-bronze">PVJ-000000</span>
+        </div>
+        <button type="button" id="ldCloseBtn" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="sheet-body">
+        <h2 id="ldName" class="sheet-title">Client Name</h2>
+        <p id="ldMeta" class="muted"></p>
+
+        <div class="quick-actions">
+          <a id="ldCallBtn" href="tel:" class="qa-btn qa-call">Call Client</a>
+          <a id="ldWaBtn" href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="qa-btn qa-wa">WhatsApp</a>
+          <a id="ldSmsBtn" href="sms:" class="qa-btn qa-sms">SMS</a>
+        </div>
+
+        <div id="ldDetailsBox" class="details-grid"></div>
+        <div id="ldMessageBox" class="message-box hidden"></div>
+
+        <form id="ldUpdateForm" class="update-form">
+          <div class="two-col">
+            <label class="field">
+              <span>Status</span>
+              <select id="ldStatus">
+                <option value="new">New</option>
+                <option value="contacted">Contacted</option>
+                <option value="site_visit">Site Visit</option>
+                <option value="quoted">Quoted</option>
+                <option value="won">Won</option>
+                <option value="lost">Lost</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Priority</span>
+              <select id="ldPriority">
+                <option value="normal">Normal</option>
+                <option value="high">High</option>
+                <option value="low">Low</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="two-col">
+            <label class="field">
+              <span>Follow-Up Date</span>
+              <input type="date" id="ldFollowUp">
+            </label>
+            <label class="field">
+              <span>Quoted Amount (&#8377;)</span>
+              <input type="number" id="ldQuote" min="0" step="100" placeholder="e.g., 45000">
+            </label>
+          </div>
+
+          <div class="form-row-actions">
+            <button type="submit" class="btn btn-primary btn-sm">Save Updates</button>
+            <button type="button" id="ldDeleteBtn" class="btn btn-danger btn-sm">Delete</button>
+          </div>
+        </form>
+
+        <div class="notes-section">
+          <h3>Call &amp; Visit Notes</h3>
+          <form id="ldNoteForm" class="note-form">
+            <input type="text" id="ldNoteInput" maxlength="1000" placeholder="Add follow-up note or measurement detail...">
+            <button type="submit" class="btn btn-secondary btn-sm">Add</button>
+          </form>
+          <div id="ldNotesList" class="notes-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD LABOUR LOG MODAL -->
+  <div id="labourModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="labModalTitle">
+    <div class="sheet-card">
+      <div class="sheet-head">
+        <h3 id="labModalTitle">Log Daily Labour</h3>
+        <button type="button" id="labCloseBtn" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+      <form id="labourForm" class="sheet-body stack-md">
+        <label class="field">
+          <span>Saved Worker (Optional)</span>
+          <select id="labWorkerSelect">
+            <option value="">-- New / One-off Worker --</option>
+          </select>
+        </label>
+        <div class="two-col">
+          <label class="field">
+            <span>Worker Name *</span>
+            <input type="text" id="labWorkerName" required placeholder="e.g., Ramesh Pawar">
+          </label>
+          <label class="field">
+            <span>Role</span>
+            <select id="labRole">
+              <option value="Painter">Painter</option>
+              <option value="Polisher">Polisher</option>
+              <option value="Texture Artist">Texture Artist</option>
+              <option value="Helper">Helper</option>
+              <option value="Waterproofing">Waterproofing</option>
+              <option value="Supervisor">Supervisor</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+        </div>
+        <div class="two-col">
+          <label class="field">
+            <span>Work Site *</span>
+            <input type="text" id="labWorkSite" required placeholder="e.g., Baner - 3 BHK Flat">
+          </label>
+          <label class="field">
+            <span>Work Date *</span>
+            <input type="date" id="labWorkDate" required>
+          </label>
+        </div>
+        <div class="two-col">
+          <label class="field">
+            <span>Shift</span>
+            <select id="labShift">
+              <option value="day">Day Shift</option>
+              <option value="night">Night Shift</option>
+              <option value="both">Day + Night (Both)</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Attendance</span>
+            <select id="labAttendance">
+              <option value="present">Full Day</option>
+              <option value="half_day">Half Day</option>
+              <option value="absent">Absent</option>
+            </select>
+          </label>
+        </div>
+        <div class="three-col">
+          <label class="field">
+            <span>Daily Wage (&#8377;)</span>
+            <input type="number" id="labDailyWage" min="0" step="10" value="800">
+          </label>
+          <label class="field">
+            <span>Overtime (&#8377;)</span>
+            <input type="number" id="labOvertime" min="0" step="10" value="0">
+          </label>
+          <label class="field">
+            <span>Advance (&#8377;)</span>
+            <input type="number" id="labAdvance" min="0" step="10" value="0">
+          </label>
+        </div>
+        <div class="two-col">
+          <label class="field">
+            <span>Payment Status</span>
+            <select id="labPayStatus">
+              <option value="unpaid">Unpaid</option>
+              <option value="partial">Partial</option>
+              <option value="paid">Paid</option>
+            </select>
+          </label>
+          <label class="field" style="justify-content:flex-end">
+            <span class="check-inline"><input type="checkbox" id="labSaveWorker"> Save to Roster</span>
+          </label>
+        </div>
+        <label class="field">
+          <span>Notes (Optional)</span>
+          <input type="text" id="labNotes" maxlength="500" placeholder="e.g., 2 coats primer completed">
+        </label>
+        <div id="labFormError" class="alert-error hidden"></div>
+        <button type="submit" class="btn btn-primary btn-block">Save Labour Entry</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ADD WORKER MODAL -->
+  <div id="workerModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="wrkModalTitle">
+    <div class="sheet-card">
+      <div class="sheet-head">
+        <h3 id="wrkModalTitle">Add Worker to Roster</h3>
+        <button type="button" id="wrkCloseBtn" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+      <form id="workerForm" class="sheet-body stack-md">
+        <label class="field">
+          <span>Worker Name *</span>
+          <input type="text" id="wrkName" required placeholder="e.g., Suresh Mane">
+        </label>
+        <div class="two-col">
+          <label class="field">
+            <span>Phone</span>
+            <input type="tel" id="wrkPhone" placeholder="98XXXXXXXX">
+          </label>
+          <label class="field">
+            <span>Role</span>
+            <select id="wrkRole">
+              <option value="Painter">Painter</option>
+              <option value="Polisher">Polisher</option>
+              <option value="Texture Artist">Texture Artist</option>
+              <option value="Helper">Helper</option>
+              <option value="Waterproofing">Waterproofing</option>
+              <option value="Supervisor">Supervisor</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+        </div>
+        <label class="field">
+          <span>Default Daily Wage (&#8377;)</span>
+          <input type="number" id="wrkWage" min="0" step="10" value="800">
+        </label>
+        <div id="wrkFormError" class="alert-error hidden"></div>
+        <button type="submit" class="btn btn-primary btn-block">Save Worker</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./supabase-config.js?v=5"></script>
+  <script src="./supabase-client.js?v=5"></script>
+  <script src="./app.js?v=5"></script>
+</body>
+</html>

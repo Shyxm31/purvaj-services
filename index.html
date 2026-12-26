@@ -1,0 +1,2034 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Purvaj Painting and Polishing Services — Pune's trusted painting, wood polishing, texture art, and building contract specialists with 25+ years of experience serving across Maharashtra. Powered by genuine Asian Paints materials.">
+  <title>PURVAJ — Painting & Polishing Services | 25+ Years Experience</title>
+
+  <!-- Browser Tab Favicon: Inline Bronze Lotus SVG + Image Fallbacks -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%238A531E'/%3E%3Cstop offset='50%25' stop-color='%23C68B42'/%3E%3Cstop offset='100%25' stop-color='%239E6327'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M60 8 C50 24, 48 42, 60 56 C72 42, 70 24, 60 8 Z' fill='none' stroke='url(%23g)' stroke-width='4.5' stroke-linejoin='round'/%3E%3Cpath d='M60 20 C55 30, 54 40, 60 48 C66 40, 65 30, 60 20 Z' fill='url(%23g)' opacity='0.9'/%3E%3Cpath d='M56 54 C42 46, 34 30, 36 16 C48 22, 54 34, 56 54 Z' fill='none' stroke='url(%23g)' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M64 54 C78 46, 86 30, 84 16 C72 22, 66 34, 64 54 Z' fill='none' stroke='url(%23g)' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M52 57 C34 56, 18 44, 16 28 C30 28, 44 38, 52 57 Z' fill='none' stroke='url(%23g)' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M68 57 C86 56, 102 44, 104 28 C90 28, 76 38, 68 57 Z' fill='none' stroke='url(%23g)' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M48 61 C36 66, 26 64, 22 56 C32 54, 42 56, 48 61 Z' fill='none' stroke='url(%23g)' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M72 61 C84 66, 94 64, 98 56 C88 54, 78 56, 72 61 Z' fill='none' stroke='url(%23g)' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M60 61 L51 69 L60 76 L69 69 Z' fill='none' stroke='url(%23g)' stroke-width='3.8' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/jpeg" href="./assets/brand/logo.jpeg">
+  <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png">
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#1E242B',
+            'charcoal-light': '#2B333C',
+            bronze: '#9E6327',
+            'bronze-light': '#C68B42',
+            alabaster: '#FAF8F5',
+            linen: '#F2ECE4',
+            sage: '#93A396',
+            taupe: '#CFC4B6',
+            dusty: '#8DA3B5',
+            terracotta: '#BA7E6B'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base Custom Styling */
+    html {
+      overflow-x: clip;
+    }
+    body {
+      background-color: #FAF8F5;
+      color: #1E242B;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: clip;
+    }
+    /* Prevent iOS Safari zoom & fix date/select rendering on mobile */
+    @media (max-width: 639px) {
+      input[type="text"], input[type="tel"], input[type="date"], select, textarea {
+        font-size: 16px !important;
+      }
+      input[type="date"] {
+        min-height: 46px;
+        -webkit-appearance: none;
+        appearance: none;
+      }
+    }
+
+    /* Bronze Gradient Text & Buttons */
+    .text-bronze-grad {
+      background: linear-gradient(135deg, #9E6327 0%, #C68B42 50%, #8A531E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .bg-bronze-grad {
+      background: linear-gradient(135deg, #9E6327 0%, #C68B42 100%);
+    }
+    .bg-bronze-grad:hover {
+      background: linear-gradient(135deg, #8A531E 0%, #B37B35 100%);
+    }
+
+    /* Architectural Curved Frame */
+    .arch-frame-tl {
+      border-top-left-radius: 5rem;
+      border-bottom-right-radius: 2.5rem;
+    }
+
+    /* Page View Transitions */
+    .page-view {
+      display: none;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .page-view.active-page {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Active Navigation Highlight */
+    .nav-link-active {
+      color: #9E6327 !important;
+      position: relative;
+    }
+    .nav-link-active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -6px;
+      height: 2px;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, #9E6327 0%, #C68B42 100%);
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Hero Parallax Swatch Strips */
+    .swatch-strip {
+      transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+      will-change: transform;
+    }
+
+    /* Glass Sticky Header */
+    .glass-nav {
+      background: rgba(250, 248, 245, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(158, 99, 39, 0.14);
+    }
+
+    /* Custom Range Slider */
+    input[type="range"].purvaj-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      background: #E2D9CE;
+      border-radius: 9999px;
+      outline: none;
+    }
+    input[type="range"].purvaj-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #9E6327, #C68B42);
+      border: 3px solid #FAF8F5;
+      box-shadow: 0 2px 8px rgba(30, 36, 43, 0.25);
+      cursor: pointer;
+    }
+    input[type="range"].purvaj-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #9E6327, #C68B42);
+      border: 3px solid #FAF8F5;
+      box-shadow: 0 2px 8px rgba(30, 36, 43, 0.25);
+      cursor: pointer;
+    }
+
+    /* Before/After Comparison Container */
+    .ba-container {
+      position: relative;
+      overflow: hidden;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: none;
+    }
+    .ba-after {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      clip-path: inset(0 0 0 50%);
+    }
+    .ba-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      background: #FAF8F5;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.35);
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+    .ba-knob {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, #9E6327, #C68B42);
+      border: 3px solid #FAF8F5;
+      box-shadow: 0 4px 16px rgba(30, 36, 43, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+
+    /* Subtle Plaster Texture Pattern */
+    .texture-grain {
+      background-image: radial-gradient(rgba(30, 36, 43, 0.04) 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+
+    /* Print Styling for Rate Sheet */
+    @media print {
+      header, footer, .no-print, #floatingActions {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #1E242B !important;
+      }
+      #page-ratesheet {
+        display: block !important;
+        opacity: 1 !important;
+        transform: none !important;
+        padding-top: 0 !important;
+      }
+      .print-break-avoid {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-bronze/20 selection:text-charcoal flex flex-col min-h-screen">
+
+  <!-- Reusable SVG Logo Definition (do NOT use display:none/hidden — breaks gradient in mobile WebKit!) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none" aria-hidden="true">
+    <defs>
+      <linearGradient id="purvajBronze" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#8A531E"/>
+        <stop offset="50%" stop-color="#C68B42"/>
+        <stop offset="100%" stop-color="#9E6327"/>
+      </linearGradient>
+      <symbol id="purvaj-lotus" viewBox="0 0 120 80">
+        <path d="M60 8 C50 24, 48 42, 60 56 C72 42, 70 24, 60 8 Z" fill="none" stroke="url(#purvajBronze)" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M60 20 C55 30, 54 40, 60 48 C66 40, 65 30, 60 20 Z" fill="url(#purvajBronze)" opacity="0.85"/>
+        <path d="M56 54 C42 46, 34 30, 36 16 C48 22, 54 34, 56 54 Z" fill="none" stroke="url(#purvajBronze)" stroke-width="3.6" stroke-linejoin="round"/>
+        <path d="M64 54 C78 46, 86 30, 84 16 C72 22, 66 34, 64 54 Z" fill="none" stroke="url(#purvajBronze)" stroke-width="3.6" stroke-linejoin="round"/>
+        <path d="M52 57 C34 56, 18 44, 16 28 C30 28, 44 38, 52 57 Z" fill="none" stroke="url(#purvajBronze)" stroke-width="3.6" stroke-linejoin="round"/>
+        <path d="M68 57 C86 56, 102 44, 104 28 C90 28, 76 38, 68 57 Z" fill="none" stroke="url(#purvajBronze)" stroke-width="3.6" stroke-linejoin="round"/>
+        <path d="M48 61 C36 66, 26 64, 22 56 C32 54, 42 56, 48 61 Z" fill="none" stroke="url(#purvajBronze)" stroke-width="3.2" stroke-linejoin="round"/>
+        <path d="M72 61 C84 66, 94 64, 98 56 C88 54, 78 56, 72 61 Z" fill="none" stroke="url(#purvajBronze)" stroke-width="3.2" stroke-linejoin="round"/>
+        <path d="M60 61 L51 69 L60 76 L69 69 Z" fill="none" stroke="url(#purvajBronze)" stroke-width="3.4" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- STICKY GLASS NAVIGATION BAR -->
+  <header class="glass-nav fixed top-0 left-0 right-0 z-50 transition-all duration-300 no-print" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo -->
+      <a href="#home" data-route="home" class="route-link flex items-center gap-3 group shrink-0" aria-label="Purvaj Home">
+        <svg class="w-11 h-8 transition-transform duration-300 group-hover:scale-105" aria-hidden="true">
+          <use href="#purvaj-lotus"></use>
+        </svg>
+        <div class="leading-none">
+          <span class="block text-xl font-bold tracking-[0.22em] text-charcoal">PURVAJ</span>
+          <span class="block text-[9px] font-semibold tracking-[0.2em] text-bronze uppercase mt-1">Painting &amp; Polishing</span>
+        </div>
+      </a>
+
+      <!-- Desktop 3-Page Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-charcoal/75" aria-label="Primary Navigation">
+        <a href="#home" data-route="home" class="route-link nav-item hover:text-bronze transition-colors">Home</a>
+        <a href="#projects" data-route="projects" class="route-link nav-item hover:text-bronze transition-colors">Projects</a>
+        <a href="#ratesheet" data-route="ratesheet" class="route-link nav-item hover:text-bronze transition-colors">Rate Sheet</a>
+      </nav>
+
+      <!-- Desktop Actions -->
+      <div class="hidden md:flex items-center gap-3 shrink-0">
+        <a href="tel:+919850327043" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full border border-charcoal/15 bg-white/75 text-xs font-semibold text-charcoal hover:border-bronze hover:text-bronze transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+          <span>+91 98503 27043</span>
+        </a>
+        <button type="button" id="navBookBtn" class="bg-bronze-grad text-white text-xs font-semibold px-5 py-2.5 rounded-full shadow-md shadow-bronze/20 transition-all hover:shadow-lg hover:-translate-y-0.5">
+          Book Free Site Visit
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button type="button" id="mobileMenuBtn" class="md:hidden p-2 rounded-xl border border-charcoal/15 text-charcoal hover:bg-linen transition-colors" aria-label="Toggle Menu" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden bg-alabaster border-t border-bronze/15 px-6 py-5 space-y-4 shadow-xl">
+      <div class="flex flex-col space-y-3 text-sm font-semibold text-charcoal">
+        <a href="#home" data-route="home" class="route-link mobile-link py-1.5 hover:text-bronze">Home</a>
+        <a href="#projects" data-route="projects" class="route-link mobile-link py-1.5 hover:text-bronze">Projects</a>
+        <a href="#ratesheet" data-route="ratesheet" class="route-link mobile-link py-1.5 hover:text-bronze">Rate Sheet</a>
+      </div>
+      <div class="pt-3 border-t border-charcoal/10 flex flex-col gap-3">
+        <a href="tel:+919850327043" class="text-center py-2.5 rounded-full border border-charcoal/20 text-sm font-semibold text-charcoal">+91 98503 27043</a>
+        <button type="button" id="mobileBookBtn" class="bg-bronze-grad text-white py-2.5 rounded-full text-sm font-semibold shadow-md">Book Free Site Visit</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN APPLICATION CONTAINER -->
+  <main class="flex-1 pt-20">
+
+    <!-- ============================================================ -->
+    <!-- PAGE 1: HOME (#home)                                         -->
+    <!-- ============================================================ -->
+    <div id="page-home" class="page-view active-page">
+      <!-- Scroll-Driven Editorial Hero -->
+      <section class="relative pt-10 pb-16 lg:pt-16 lg:pb-24 overflow-hidden texture-grain">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex justify-center mb-6">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-linen border border-bronze/25 text-xs font-semibold tracking-wider uppercase text-bronze">
+              <span class="w-2 h-2 rounded-full bg-bronze animate-pulse"></span>
+              Pune Main Branch &middot; Serving Across Maharashtra
+            </div>
+          </div>
+
+          <div class="text-center max-w-4xl mx-auto relative z-10">
+            <div class="min-h-[115px] sm:min-h-[145px] lg:min-h-[170px] flex flex-col items-center justify-center">
+              <h1 id="heroTitlePrimary" class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-charcoal leading-[1.06] transition-all duration-300">
+                CRAFTED IN <span class="text-bronze-grad italic">COLOR</span>
+              </h1>
+              <p id="heroTitleSecondary" class="font-serif text-xl sm:text-3xl lg:text-4xl font-medium text-charcoal/65 mt-2 tracking-wide transition-all duration-300">
+                Finished to Last &mdash; Painting &amp; Wood Polishing
+              </p>
+            </div>
+            <p class="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-charcoal/70 leading-relaxed">
+              Backed by <strong class="font-semibold text-charcoal">25+ years of trusted craftsmanship</strong>, we exclusively use genuine <strong class="font-semibold text-charcoal">Asian Paints</strong> emulsions, primers, wood finishes, and waterproofing systems&mdash;paired with dust-free sanding and trained in-house artisans across Pune &amp; Maharashtra.
+            </p>
+
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+              <a href="#ratesheet" data-route="ratesheet" class="route-link w-full sm:w-auto bg-bronze-grad text-white font-semibold text-sm px-8 py-3.5 rounded-full shadow-lg shadow-bronze/25 hover:shadow-xl hover:-translate-y-0.5 transition-all">
+                View Rate Sheet &amp; Estimator &rarr;
+              </a>
+              <a href="#projects" data-route="projects" class="route-link w-full sm:w-auto bg-white border border-charcoal/15 text-charcoal font-semibold text-sm px-8 py-3.5 rounded-full hover:border-bronze hover:text-bronze transition-all">
+                Explore Previous Projects
+              </a>
+            </div>
+          </div>
+
+          <!-- Tactile Paint-Roller Swatch Cards (Even 2x2 grid on mobile, staggered parallax on desktop) -->
+          <div class="mt-10 md:mt-14 grid grid-cols-2 md:grid-cols-4 gap-3.5 sm:gap-6 items-stretch md:items-end max-w-5xl mx-auto" aria-hidden="true">
+            <div class="swatch-strip bg-taupe rounded-t-3xl rounded-b-xl h-44 md:h-60 p-4 flex flex-col justify-between shadow-lg border border-black/5" data-speed="-18">
+              <div class="w-full h-5 rounded-full bg-[#EFE9DF] shadow-inner border border-black/10"></div>
+              <div class="text-charcoal/80">
+                <span class="block text-[10px] font-bold uppercase tracking-widest opacity-70">PV-104</span>
+                <span class="font-serif text-base font-semibold">Warm Taupe</span>
+                <span class="block text-[11px] opacity-75">Royale Matte</span>
+              </div>
+            </div>
+            <div class="swatch-strip bg-dusty rounded-t-3xl rounded-b-xl h-44 md:h-72 p-4 flex flex-col justify-between shadow-xl border border-black/5" data-speed="22">
+              <div class="w-full h-5 rounded-full bg-[#DCE6EE] shadow-inner border border-black/10"></div>
+              <div class="text-white">
+                <span class="block text-[10px] font-bold uppercase tracking-widest opacity-80">PV-208</span>
+                <span class="font-serif text-base font-semibold">Deccan Blue</span>
+                <span class="block text-[11px] opacity-85">Luxury Silk</span>
+              </div>
+            </div>
+            <div class="swatch-strip bg-[#EFE8DF] rounded-t-3xl rounded-b-xl h-44 md:h-64 p-4 flex flex-col justify-between shadow-lg border border-bronze/15" data-speed="-14">
+              <div class="w-full h-5 rounded-full bg-white shadow-inner border border-black/5"></div>
+              <div class="text-charcoal/85">
+                <span class="block text-[10px] font-bold uppercase tracking-widest text-bronze">PV-012</span>
+                <span class="font-serif text-base font-semibold">Alabaster</span>
+                <span class="block text-[11px] opacity-70">Lime Plaster</span>
+              </div>
+            </div>
+            <div class="swatch-strip bg-sage rounded-t-3xl rounded-b-xl h-44 md:h-[19rem] p-4 flex flex-col justify-between shadow-xl border border-black/5" data-speed="16">
+              <div class="w-full h-5 rounded-full bg-[#D8E1D9] shadow-inner border border-black/10"></div>
+              <div class="text-white">
+                <span class="block text-[10px] font-bold uppercase tracking-widest opacity-80">PV-319</span>
+                <span class="font-serif text-base font-semibold">Sage Mist</span>
+                <span class="block text-[11px] opacity-85">Anti-Damp Satin</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trust Strip -->
+          <div class="mt-12 pt-8 border-t border-charcoal/10 grid grid-cols-2 lg:grid-cols-5 gap-6 max-w-6xl mx-auto text-center">
+            <div>
+              <span class="block text-sm font-bold text-charcoal">Asian Paints Exclusive</span>
+              <span class="text-xs text-charcoal/60">Genuine Sealed Materials</span>
+            </div>
+            <div>
+              <span class="block text-sm font-bold text-charcoal">Full Building Contracts</span>
+              <span class="text-xs text-charcoal/60">CHS, Towers &amp; Commercial</span>
+            </div>
+            <div>
+              <span class="block text-sm font-bold text-charcoal">25+ Years Experience</span>
+              <span class="text-xs text-charcoal/60">Skilled Master Artisans</span>
+            </div>
+            <div>
+              <span class="block text-sm font-bold text-charcoal">Dust-Free &amp; Safe</span>
+              <span class="text-xs text-charcoal/60">Scaffolding &amp; Vacuum Prep</span>
+            </div>
+            <div class="col-span-2 lg:col-span-1">
+              <span class="block text-sm font-bold text-charcoal">On-Time Handover</span>
+              <span class="text-xs text-charcoal/60">Pune &amp; Across Maharashtra</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brief Services Overview -->
+      <section class="py-20 bg-linen/70 border-y border-bronze/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.22em] text-bronze">Our Expertise</span>
+              <h2 class="font-serif text-3xl sm:text-5xl font-bold text-charcoal mt-2">Services Overview</h2>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="#projects" data-route="projects" class="route-link px-5 py-2.5 rounded-full text-xs font-semibold bg-white border border-charcoal/15 text-charcoal hover:border-bronze hover:text-bronze transition-colors">See Projects &rarr;</a>
+              <a href="#ratesheet" data-route="ratesheet" class="route-link px-5 py-2.5 rounded-full text-xs font-semibold bg-charcoal text-white hover:bg-bronze-grad transition-colors">See Rate Sheet &rarr;</a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <article class="reveal bg-alabaster rounded-3xl p-7 border border-bronze/15 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-charcoal">Interior &amp; Exterior Painting</h3>
+                <p class="text-sm text-charcoal/70 mt-3 leading-relaxed">Genuine <strong class="font-semibold text-charcoal">Asian Paints</strong> Royale, Tractor Emulsion, and Apex Ultima systems for lasting shade accuracy and weatherproof exterior protection.</p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-charcoal/10 flex items-center justify-between text-xs font-semibold text-bronze">
+                <a href="#ratesheet" data-route="ratesheet" class="route-link hover:underline">Check Rates</a>
+                <a href="#projects" data-route="projects" class="route-link hover:underline">Work Gallery &rarr;</a>
+              </div>
+            </article>
+
+            <article class="reveal bg-alabaster rounded-3xl p-7 border border-bronze/15 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-charcoal">Wood Polishing &amp; Finishing</h3>
+                <p class="text-sm text-charcoal/70 mt-3 leading-relaxed">Authentic <strong class="font-semibold text-charcoal">Asian Paints WoodTech PU</strong>, Melamine, Duco spray finishes, teakwood restoration, and natural matte-to-gloss grain coats.</p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-charcoal/10 flex items-center justify-between text-xs font-semibold text-bronze">
+                <a href="#ratesheet" data-route="ratesheet" class="route-link hover:underline">Check Rates</a>
+                <a href="#projects" data-route="projects" class="route-link hover:underline">Work Gallery &rarr;</a>
+              </div>
+            </article>
+
+            <article class="reveal bg-alabaster rounded-3xl p-7 border border-bronze/15 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-charcoal">Designer Textures &amp; Stencils</h3>
+                <p class="text-sm text-charcoal/70 mt-3 leading-relaxed">Hand-troweled Royale Play textures, lime plaster, Venetian marble effects, metallic accents, and bespoke feature walls.</p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-charcoal/10 flex items-center justify-between text-xs font-semibold text-bronze">
+                <a href="#ratesheet" data-route="ratesheet" class="route-link hover:underline">Check Rates</a>
+                <a href="#projects" data-route="projects" class="route-link hover:underline">Work Gallery &rarr;</a>
+              </div>
+            </article>
+
+            <article class="reveal bg-alabaster rounded-3xl p-7 border border-bronze/15 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-charcoal">Waterproofing &amp; Surface Prep</h3>
+                <p class="text-sm text-charcoal/70 mt-3 leading-relaxed">Powered by <strong class="font-semibold text-charcoal">Asian Paints SmartCare Waterproofing</strong>&mdash;structural crack filling, seepage barriers, elastomeric terrace sealing, and putty leveling.</p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-charcoal/10 flex items-center justify-between text-xs font-semibold text-bronze">
+                <a href="#ratesheet" data-route="ratesheet" class="route-link hover:underline">Check Rates</a>
+                <a href="#projects" data-route="projects" class="route-link hover:underline">Work Gallery &rarr;</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent On-Site Work Showcase -->
+      <section class="py-16 lg:py-20 bg-alabaster border-b border-bronze/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6 reveal">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.22em] text-bronze">Real Site Photography</span>
+              <h2 class="font-serif text-3xl sm:text-5xl font-bold text-charcoal mt-2">Recent Previous Work</h2>
+              <p class="text-sm text-charcoal/70 mt-2 max-w-xl">A glimpse from our active and completed interior painting, sculptural ceiling, and custom arch finishing sites.</p>
+            </div>
+            <a href="#projects" data-route="projects" class="route-link self-start md:self-auto px-5 py-2.5 rounded-full text-xs font-semibold bg-charcoal text-white hover:bg-bronze-grad transition-colors">View Full Portfolio &rarr;</a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal" id="homeRecentWorkGrid">
+            <article class="home-work-card group bg-white rounded-3xl overflow-hidden border border-bronze/15 shadow-sm hover:shadow-xl transition-all cursor-pointer" data-project-idx="0">
+              <div class="relative aspect-[4/5] overflow-hidden bg-linen">
+                <img src="./assets/work/curved-ceiling-arch.jpg" alt="Multi-tier curved ceiling and smooth matte interior wall finish with arched doorway" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/75 via-transparent to-transparent"></div>
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-charcoal text-[10px] font-bold uppercase tracking-wider shadow-sm">Site Photo</span>
+                <div class="absolute bottom-4 left-4 right-4 text-white">
+                  <span class="block text-[11px] font-semibold uppercase tracking-wider text-bronze-light">Interior &amp; Ceiling Finish</span>
+                  <h3 class="font-serif text-xl font-bold mt-0.5 leading-snug">Curved Ceiling &amp; Archway</h3>
+                </div>
+              </div>
+            </article>
+
+            <article class="home-work-card group bg-white rounded-3xl overflow-hidden border border-bronze/15 shadow-sm hover:shadow-xl transition-all cursor-pointer" data-project-idx="1">
+              <div class="relative aspect-[4/5] overflow-hidden bg-linen">
+                <img src="./assets/work/arch-paneling-finish.jpg" alt="Two-tone curved arch accent wall and dark fluted wood paneling interior finish" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/75 via-transparent to-transparent"></div>
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-charcoal text-[10px] font-bold uppercase tracking-wider shadow-sm">Site Photo</span>
+                <div class="absolute bottom-4 left-4 right-4 text-white">
+                  <span class="block text-[11px] font-semibold uppercase tracking-wider text-bronze-light">Wood &amp; Accent Wall</span>
+                  <h3 class="font-serif text-xl font-bold mt-0.5 leading-snug">Arch Accent &amp; Fluted Paneling</h3>
+                </div>
+              </div>
+            </article>
+
+            <article class="home-work-card group bg-white rounded-3xl overflow-hidden border border-bronze/15 shadow-sm hover:shadow-xl transition-all cursor-pointer" data-project-idx="2">
+              <div class="relative aspect-[4/5] overflow-hidden bg-linen">
+                <img src="./assets/work/wave-ceiling-finish.jpg" alt="Wave-layered sculptural false ceiling with recessed lighting and smooth satin wall finish" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/75 via-transparent to-transparent"></div>
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-charcoal text-[10px] font-bold uppercase tracking-wider shadow-sm">Site Photo</span>
+                <div class="absolute bottom-4 left-4 right-4 text-white">
+                  <span class="block text-[11px] font-semibold uppercase tracking-wider text-bronze-light">Precision Wall Coating</span>
+                  <h3 class="font-serif text-xl font-bold mt-0.5 leading-snug">Wave Ceiling &amp; Satin Finish</h3>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Building & Society Painting Contracts Section -->
+      <section class="py-16 lg:py-20 bg-alabaster">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="reveal bg-charcoal text-white rounded-[2.25rem] overflow-hidden shadow-2xl border border-bronze/30 grid grid-cols-1 lg:grid-cols-12">
+            <!-- Left Content -->
+            <div class="lg:col-span-7 p-8 sm:p-12 lg:p-14 flex flex-col justify-between space-y-6">
+              <div>
+                <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-bronze/20 border border-bronze-light/40 text-bronze-light text-[11px] font-bold uppercase tracking-[0.2em]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-bronze-light"></span>
+                  Turnkey Bulk Execution &middot; Maharashtra
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-4 leading-tight">
+                  Building &amp; Society <span class="text-bronze-light italic">Painting Contracts</span>
+                </h2>
+                <p class="text-sm sm:text-base text-white/75 mt-4 leading-relaxed max-w-2xl">
+                  Every residential home, commercial space, and housing society contract is executed with authentic <strong class="font-semibold text-white">Asian Paints</strong> product lines (<em>Royale</em>, <em>Tractor Emulsion</em>, <em>Apex Ultima</em>, <em>WoodTech PU</em>, and <em>SmartCare Waterproofing</em>), ensuring consistent shade accuracy, durability, and manufacturer-backed finish quality.
+                </p>
+                <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium text-white/85">
+                  <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">Housing Societies (CHS)</span>
+                  <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">Commercial Complexes</span>
+                  <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">Residential Towers</span>
+                  <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">Villas &amp; Bungalows</span>
+                  <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">Hospitals &amp; Schools</span>
+                  <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">Industrial Warehouses</span>
+                </div>
+              </div>
+
+              <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+                <button type="button" id="homeContractQuoteBtn" class="bg-bronze-grad text-white font-semibold text-sm px-7 py-3.5 rounded-full shadow-lg shadow-bronze/25 hover:shadow-xl hover:-translate-y-0.5 transition-all text-center">
+                  Request Building Contract Quote
+                </button>
+                <a href="#ratesheet" data-route="ratesheet" class="route-link inline-flex items-center justify-center gap-2 border border-white/25 text-white font-semibold text-sm px-7 py-3.5 rounded-full hover:bg-white/10 transition-colors">
+                  View Contract Rates &rarr;
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Highlights Panel -->
+            <div class="lg:col-span-5 bg-charcoal-light/80 border-t lg:border-t-0 lg:border-l border-white/10 p-8 sm:p-10 lg:p-12 flex flex-col justify-center">
+              <h3 class="text-xs font-bold uppercase tracking-[0.2em] text-bronze-light mb-5">Contract Guarantees</h3>
+              <ul class="space-y-4 text-sm">
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-bronze/25 text-bronze-light flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                  <div>
+                    <span class="block font-semibold text-white">Scaffolding &amp; Swing-Stage Safety</span>
+                    <span class="text-xs text-white/60">Harness-certified crew &amp; full high-rise safety gear.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-bronze/25 text-bronze-light flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                  <div>
+                    <span class="block font-semibold text-white">Dedicated Site Supervisor</span>
+                    <span class="text-xs text-white/60">Single point of contact with daily committee updates.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-bronze/25 text-bronze-light flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                  <div>
+                    <span class="block font-semibold text-white">Milestone-Based Billing</span>
+                    <span class="text-xs text-white/60">Clear stage-wise invoicing tied to approved completion.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-bronze/25 text-bronze-light flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                  <div>
+                    <span class="block font-semibold text-white">Written Warranty</span>
+                    <span class="text-xs text-white/60">Backed finish &amp; waterproofing warranty on contract scope.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-bronze/25 text-bronze-light flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+                  <div>
+                    <span class="block font-semibold text-white">Bulk Project Pricing</span>
+                    <span class="text-xs text-white/60">Competitive per sq. ft. rates for large-area tenders.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4-Step Execution Process -->
+      <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-bronze">How We Work</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-charcoal mt-2">The Purvaj 4-Step Standard</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="reveal bg-white rounded-3xl p-7 border border-bronze/15 shadow-sm">
+              <span class="font-serif text-4xl font-bold text-bronze-grad">01</span>
+              <h3 class="font-serif text-xl font-bold text-charcoal mt-4">Free Site Inspection &amp; Color Consult</h3>
+              <p class="text-sm text-charcoal/70 mt-2.5 leading-relaxed">Accurate area measurement, dampness check, lighting-matched swatches, and a clear written quotation.</p>
+            </div>
+            <div class="reveal bg-white rounded-3xl p-7 border border-bronze/15 shadow-sm">
+              <span class="font-serif text-4xl font-bold text-bronze-grad">02</span>
+              <h3 class="font-serif text-xl font-bold text-charcoal mt-4">Surface Prep &amp; Furniture Masking</h3>
+              <p class="text-sm text-charcoal/70 mt-2.5 leading-relaxed">Floors, switches, and furniture fully covered with drop sheets. Vacuum sanding and crack-filling for smooth walls.</p>
+            </div>
+            <div class="reveal bg-white rounded-3xl p-7 border border-bronze/15 shadow-sm">
+              <span class="font-serif text-4xl font-bold text-bronze-grad">03</span>
+              <h3 class="font-serif text-xl font-bold text-charcoal mt-4">Precision Application &amp; Multi-Coat Curing</h3>
+              <p class="text-sm text-charcoal/70 mt-2.5 leading-relaxed">Sealed branded tins opened on-site. Multi-coat priming, painting, or PU polishing with proper drying intervals.</p>
+            </div>
+            <div class="reveal bg-white rounded-3xl p-7 border border-bronze/15 shadow-sm">
+              <span class="font-serif text-4xl font-bold text-bronze-grad">04</span>
+              <h3 class="font-serif text-xl font-bold text-charcoal mt-4">Final Walkthrough &amp; 100% Cleanup</h3>
+              <p class="text-sm text-charcoal/70 mt-2.5 leading-relaxed">Room-by-room snag inspection, spotless post-work cleaning, and on-time handover of your freshly finished space.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Purvaj Split Section + Testimonials -->
+      <section class="py-20 bg-linen/50 border-t border-bronze/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20 reveal">
+            <div class="lg:col-span-6 space-y-6">
+              <span class="text-xs font-bold uppercase tracking-[0.22em] text-bronze">Why Choose Purvaj</span>
+              <h2 class="font-serif text-3xl sm:text-5xl font-bold text-charcoal leading-tight">Craftsmanship Without Shortcuts</h2>
+              <p class="text-sm sm:text-base text-charcoal/70 leading-relaxed">
+                With over <strong class="font-semibold text-charcoal">25 years of hands-on experience</strong>, from heritage teak doors in Koregaon Park to contemporary apartments in Baner and coastal villas in Mumbai, our dedicated in-house teams deliver consistent luxury finishes with zero hidden charges.
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="bg-white p-4 rounded-2xl border border-bronze/15">
+                  <div class="font-bold text-sm text-charcoal">100% Asian Paints Systems</div>
+                  <p class="text-xs text-charcoal/65 mt-1">Genuine Royale, Tractor Emulsion, Apex Ultima, WoodTech PU &amp; SmartCare Waterproofing.</p>
+                </div>
+                <div class="bg-white p-4 rounded-2xl border border-bronze/15">
+                  <div class="font-bold text-sm text-charcoal">Dedicated Supervisor</div>
+                  <p class="text-xs text-charcoal/65 mt-1">Daily progress updates and strict quality checks.</p>
+                </div>
+              </div>
+              <div class="pt-2 flex items-center gap-4">
+                <a href="tel:+919850327043" class="inline-flex items-center gap-3 bg-white px-5 py-3 rounded-2xl border border-bronze/20 shadow-sm hover:border-bronze transition-colors">
+                  <span class="w-10 h-10 rounded-full bg-linen text-bronze flex items-center justify-center font-bold">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                  </span>
+                  <span>
+                    <span class="block text-sm font-bold text-charcoal">+91 98503 27043</span>
+                    <span class="block text-[11px] text-charcoal/60">Call Us Anytime</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="arch-frame-tl overflow-hidden shadow-2xl border-4 border-white h-80 sm:h-96 flex items-end p-8 relative" style="background: linear-gradient(145deg, #CFC4B6 0%, #9E6327 100%);">
+                <div class="relative z-10 bg-alabaster/95 backdrop-blur-sm rounded-2xl p-5 max-w-xs shadow-lg">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-bronze">Maharashtra Coverage</span>
+                  <p class="font-serif text-lg font-bold text-charcoal mt-1">Pune &middot; Mumbai &middot; Thane &middot; Nashik &middot; Nagpur</p>
+                  <p class="text-xs text-charcoal/65 mt-1">Residential, villa &amp; commercial squads ready to travel statewide.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3-Column Testimonials -->
+          <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-bronze">Client Reflections</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-charcoal mt-2">What Pune Homeowners Say</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+            <blockquote class="bg-white rounded-3xl p-7 border border-bronze/15 shadow-sm">
+              <div class="flex text-bronze text-sm mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="text-sm text-charcoal/80 leading-relaxed">&ldquo;The PU finish on our Burma teak main door and dining table is flawless. Their masking kept our Baner flat completely dust-free.&rdquo;</p>
+              <footer class="mt-6 pt-4 border-t border-charcoal/10">
+                <div class="font-semibold text-sm text-charcoal">Aniruddha Deshmukh</div>
+                <div class="text-xs text-charcoal/60">Baner, Pune &middot; 3 BHK Full Polish</div>
+              </footer>
+            </blockquote>
+            <blockquote class="bg-white rounded-3xl p-7 border border-bronze/15 shadow-sm">
+              <div class="flex text-bronze text-sm mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="text-sm text-charcoal/80 leading-relaxed">&ldquo;As an interior architect, lime plaster consistency is rare. Purvaj delivered exact sample tones on time across Pune and Bandra sites.&rdquo;</p>
+              <footer class="mt-6 pt-4 border-t border-charcoal/10">
+                <div class="font-semibold text-sm text-charcoal">Meera Kulkarni</div>
+                <div class="text-xs text-charcoal/60">Koregaon Park, Pune &middot; Architect</div>
+              </footer>
+            </blockquote>
+            <blockquote class="bg-white rounded-3xl p-7 border border-bronze/15 shadow-sm">
+              <div class="flex text-bronze text-sm mb-4">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="text-sm text-charcoal/80 leading-relaxed">&ldquo;Transparent estimate before day one, polite crew, and permanent seepage treatment on our bungalow facade before monsoon.&rdquo;</p>
+              <footer class="mt-6 pt-4 border-t border-charcoal/10">
+                <div class="font-semibold text-sm text-charcoal">Rajesh &amp; Snehal Patil</div>
+                <div class="text-xs text-charcoal/60">Gangapur Road, Nashik &middot; Exterior</div>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Compact Contact Us / Request Free Site Visit Section -->
+      <section id="contact" class="scroll-mt-24 py-16 sm:py-20 bg-alabaster border-t border-bronze/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-5 reveal space-y-6">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-[0.22em] text-bronze">Contact Us</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-charcoal mt-2">Request a Free Site Visit</h2>
+                <p class="text-sm text-charcoal/70 mt-3 leading-relaxed">
+                  Connect with our Pune Main Branch for residential and commercial projects across Maharashtra.
+                </p>
+              </div>
+              <div class="bg-white rounded-3xl p-7 border border-bronze/15 shadow-sm space-y-5 text-sm">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-bronze">Pune Main Branch</span>
+                  <p class="text-charcoal font-medium mt-1">Shivane, Pune, Maharashtra 411023</p>
+                </div>
+                <div class="grid grid-cols-2 gap-4 pt-4 border-t border-charcoal/10">
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-bronze">Phone / WhatsApp</span>
+                    <a href="tel:+919850327043" class="block text-charcoal font-semibold mt-1 hover:text-bronze">+91 98503 27043</a>
+                  </div>
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-bronze">Working Hours</span>
+                    <p class="text-charcoal font-medium mt-1">Mon&ndash;Sun: 8:30 AM &ndash; 8 PM</p>
+                  </div>
+                </div>
+                <div class="pt-4 border-t border-charcoal/10">
+                  <span class="text-xs font-bold uppercase tracking-wider text-bronze">Email</span>
+                  <a href="mailto:purvajservices@gmail.com" class="block text-charcoal font-semibold mt-1 hover:text-bronze">purvajservices@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 reveal bg-white rounded-[2rem] p-7 sm:p-10 shadow-xl border border-bronze/15">
+              <form id="consultForm" novalidate class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="cfName" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-2">Full Name *</label>
+                    <input type="text" id="cfName" autocomplete="name" required maxlength="80" placeholder="e.g., Rohan Joshi" class="w-full px-4 py-3 rounded-xl border border-charcoal/15 bg-alabaster text-base sm:text-sm focus:outline-none focus:border-bronze">
+                  </div>
+                  <div>
+                    <label for="cfPhone" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-2">Phone (10-Digit) *</label>
+                    <input type="tel" id="cfPhone" inputmode="tel" autocomplete="tel" required maxlength="16" placeholder="9850327043" class="w-full px-4 py-3 rounded-xl border border-charcoal/15 bg-alabaster text-base sm:text-sm focus:outline-none focus:border-bronze">
+                  </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="cfCity" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-2">City / Area in Maharashtra *</label>
+                    <input type="text" id="cfCity" required maxlength="80" value="Pune (Main Branch)" placeholder="e.g., Baner, Pune or Mumbai" class="w-full px-4 py-3 rounded-xl border border-charcoal/15 bg-alabaster text-sm focus:outline-none focus:border-bronze">
+                  </div>
+                  <div class="min-w-0">
+                    <label for="cfService" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-2">Service Needed</label>
+                    <select id="cfService" class="w-full min-w-0 px-3.5 py-3 pr-8 rounded-xl border border-charcoal/15 bg-alabaster text-base sm:text-sm focus:outline-none focus:border-bronze truncate">
+                      <option value="Building / Housing Society Contract">Building / Housing Society Contract</option>
+                      <option value="Interior Painting">Interior Painting</option>
+                      <option value="Exterior Painting">Exterior Painting</option>
+                      <option value="Wood Polishing (PU/Melamine)">Wood Polishing (PU / Melamine / Duco)</option>
+                      <option value="Designer Textures">Designer Textures &amp; Stencils</option>
+                      <option value="Waterproofing & Prep">Waterproofing &amp; Surface Prep</option>
+                      <option value="Full Home Combo">Full Home Combo</option>
+                    </select>
+                  </div>
+                </div>
+                <div>
+                  <label for="cfDate" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-2">Preferred Inspection Date</label>
+                  <input type="date" id="cfDate" class="w-full px-4 py-3 rounded-xl border border-charcoal/15 bg-alabaster text-sm focus:outline-none focus:border-bronze">
+                </div>
+                <div>
+                  <label for="cfMessage" class="block text-xs font-bold uppercase tracking-wider text-charcoal/70 mb-2">Project Details / Message</label>
+                  <textarea id="cfMessage" rows="3" maxlength="500" placeholder="Share BHK size, wood polishing items, or estimate details..." class="w-full px-4 py-3 rounded-xl border border-charcoal/15 bg-alabaster text-sm focus:outline-none focus:border-bronze resize-none"></textarea>
+                </div>
+                <input type="text" id="cfWebsite" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+                <div id="cfError" class="hidden text-xs font-semibold text-red-700 bg-red-50 border border-red-200 rounded-xl px-4 py-3" role="alert"></div>
+                <button type="submit" class="w-full bg-bronze-grad text-white font-semibold text-sm py-4 rounded-full shadow-lg shadow-bronze/25 hover:shadow-xl transition-all">
+                  Submit Free Site Visit Request
+                </button>
+              </form>
+
+              <div id="cfSuccess" class="hidden text-center py-8 space-y-4">
+                <div class="w-16 h-16 mx-auto rounded-full bg-bronze/15 text-bronze flex items-center justify-center">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-charcoal">Site Visit Request Received</h3>
+                <p class="text-sm text-charcoal/70 max-w-md mx-auto">
+                  Thank you, <span id="cfConfirmName" class="font-semibold text-charcoal"></span>. Our team for <span id="cfConfirmCity" class="font-semibold text-charcoal"></span> will contact you shortly.
+                </p>
+                <div class="inline-block px-4 py-2 rounded-full bg-linen text-xs font-bold tracking-wider text-bronze border border-bronze/20">
+                  Reference ID: <span id="cfConfirmRef"></span>
+                </div>
+                <div class="pt-4">
+                  <button type="button" id="cfResetBtn" class="text-xs font-semibold text-charcoal/70 underline hover:text-bronze">Submit another request</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PAGE 2: PROJECTS (#projects)                                 -->
+    <!-- ============================================================ -->
+    <div id="page-projects" class="page-view">
+      <section class="py-14 lg:py-20 bg-alabaster">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.22em] text-bronze">Portfolio Gallery</span>
+              <h1 class="font-serif text-4xl sm:text-5xl font-bold text-charcoal mt-2">Previous Projects</h1>
+              <p class="text-sm text-charcoal/70 mt-2 max-w-xl">Real residential, wood polishing, texture art, and commercial transformations across Pune, Mumbai, Nashik, and Maharashtra.</p>
+            </div>
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap gap-2" id="portfolioFilters">
+              <button type="button" data-filter="all" class="pf-btn px-4 py-2 rounded-full text-xs font-semibold bg-charcoal text-white transition-all">All</button>
+              <button type="button" data-filter="building" class="pf-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-charcoal border border-charcoal/15 hover:border-bronze transition-all">Building Contracts</button>
+              <button type="button" data-filter="residential" class="pf-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-charcoal border border-charcoal/15 hover:border-bronze transition-all">Residential</button>
+              <button type="button" data-filter="polishing" class="pf-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-charcoal border border-charcoal/15 hover:border-bronze transition-all">Wood Polishing</button>
+              <button type="button" data-filter="texture" class="pf-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-charcoal border border-charcoal/15 hover:border-bronze transition-all">Texture Art</button>
+              <button type="button" data-filter="commercial" class="pf-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-charcoal border border-charcoal/15 hover:border-bronze transition-all">Commercial</button>
+            </div>
+          </div>
+
+          <!-- Interactive Before / After Transformation Slider -->
+          <div class="mb-14 bg-white rounded-[2rem] p-5 sm:p-8 shadow-lg border border-bronze/15">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-bronze">Featured Transformation</span>
+                <h2 class="font-serif text-2xl font-bold text-charcoal">Koregaon Park Heritage Villa &mdash; Living Wall &amp; Teak Door</h2>
+              </div>
+              <span class="text-xs font-medium text-charcoal/60 bg-linen px-3 py-1.5 rounded-full self-start sm:self-auto">&larr; Drag slider to compare &rarr;</span>
+            </div>
+
+            <div class="ba-container rounded-2xl h-72 sm:h-96 w-full cursor-ew-resize shadow-inner" id="baSlider" role="slider" aria-label="Before and after transformation comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+              <div class="absolute inset-0 w-full h-full flex items-end justify-between p-6 sm:p-10" style="background: linear-gradient(135deg, #B7AEA2 0%, #9E9487 60%, #877D71 100%);">
+                <svg class="absolute inset-0 w-full h-full opacity-35 pointer-events-none" viewBox="0 0 800 400" preserveAspectRatio="none">
+                  <path d="M120 0 L145 90 L130 175 L160 280" stroke="#4D473F" stroke-width="2" fill="none"/>
+                  <path d="M520 40 L495 140 L515 240 L485 360" stroke="#4D473F" stroke-width="1.5" fill="none"/>
+                  <ellipse cx="260" cy="310" rx="140" ry="60" fill="#6E665C" opacity="0.45"/>
+                  <rect x="610" y="60" width="120" height="340" rx="4" fill="#6E543D" opacity="0.7"/>
+                </svg>
+                <span class="relative z-10 px-4 py-1.5 rounded-full bg-charcoal/80 text-white text-xs font-bold uppercase tracking-wider">Before: Weathered Plaster</span>
+              </div>
+
+              <div class="ba-after" id="baAfter">
+                <div class="absolute inset-0 w-full h-full flex items-end justify-end p-6 sm:p-10" style="background: linear-gradient(135deg, #F5EFE7 0%, #E7DDD0 55%, #D9CBB8 100%);">
+                  <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 800 400" preserveAspectRatio="none">
+                    <rect x="40" y="60" width="220" height="280" rx="8" fill="none" stroke="#C68B42" stroke-width="1.5" opacity="0.4"/>
+                    <rect x="300" y="60" width="220" height="280" rx="8" fill="none" stroke="#C68B42" stroke-width="1.5" opacity="0.4"/>
+                    <rect x="610" y="60" width="120" height="340" rx="4" fill="url(#purvajBronze)" opacity="0.9"/>
+                    <rect x="625" y="90" width="90" height="120" rx="3" fill="none" stroke="#FAF8F5" stroke-width="1.5" opacity="0.45"/>
+                    <rect x="625" y="235" width="90" height="130" rx="3" fill="none" stroke="#FAF8F5" stroke-width="1.5" opacity="0.45"/>
+                  </svg>
+                  <span class="relative z-10 px-4 py-1.5 rounded-full bg-bronze-grad text-white text-xs font-bold uppercase tracking-wider shadow-md">After: Lime Plaster &amp; PU Teak</span>
+                </div>
+              </div>
+
+              <div class="ba-handle" id="baHandle">
+                <div class="ba-knob">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 15L5.25 12l3-3m7.5 6l3-3-3-3"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Filterable Portfolio Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolioGrid"></div>
+
+          <!-- Cross-Page CTA Banner -->
+          <div class="mt-16 bg-charcoal text-white rounded-[2rem] p-8 sm:p-12 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold">Planning a similar transformation?</h3>
+              <p class="text-sm text-white/70 mt-2">Explore our transparent per sq. ft. INR pricing or schedule a free site inspection.</p>
+            </div>
+            <div class="flex flex-wrap gap-3 shrink-0">
+              <a href="#ratesheet" data-route="ratesheet" class="route-link bg-bronze-grad text-white text-xs font-semibold px-6 py-3.5 rounded-full shadow-lg">View Rate Sheet</a>
+              <button type="button" id="projectsToContactBtn" class="bg-white/10 border border-white/25 text-white text-xs font-semibold px-6 py-3.5 rounded-full hover:bg-white/20 transition-colors">Book Free Visit</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PAGE 3: RATE SHEET (#ratesheet)                              -->
+    <!-- ============================================================ -->
+    <div id="page-ratesheet" class="page-view">
+      <section class="py-14 lg:py-20 bg-alabaster">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Page Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.22em] text-bronze">Transparent Pricing &middot; INR</span>
+              <h1 class="font-serif text-4xl sm:text-5xl font-bold text-charcoal mt-2">Rate Sheet &amp; Estimator</h1>
+              <p class="text-sm text-charcoal/70 mt-2 max-w-2xl">
+                Approximate indicative rates (&#8377; per sq. ft.) for Pune Main Branch and across Maharashtra using genuine <strong class="font-semibold text-charcoal">Asian Paints</strong> product lines (<em>Royale</em>, <em>Tractor Emulsion</em>, <em>Apex Ultima</em>, <em>WoodTech PU</em>, and <em>SmartCare Waterproofing</em>). Final exact quote is provided after a free on-site laser measurement.
+              </p>
+            </div>
+            <button type="button" id="printRateSheetBtn" class="no-print inline-flex items-center gap-2 bg-charcoal text-white text-xs font-semibold px-5 py-3 rounded-full hover:bg-bronze-grad transition-colors self-start md:self-auto">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5zm-3 0h.008v.008H15V10.5z"/></svg>
+              Print / Save Rate Sheet
+            </button>
+          </div>
+
+          <!-- Rate Sheet Tables Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-14">
+            <!-- Table 1: Interior Painting -->
+            <div class="print-break-avoid bg-white rounded-3xl p-6 sm:p-8 border border-bronze/15 shadow-sm">
+              <div class="flex items-center justify-between mb-4">
+                <h2 class="font-serif text-2xl font-bold text-charcoal">1. Interior Painting</h2>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-bronze bg-linen px-3 py-1 rounded-full">&#8377; / sq. ft.</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                  <thead>
+                    <tr class="border-b border-charcoal/15 text-xs uppercase tracking-wider text-charcoal/60">
+                      <th class="py-3 pr-4">Finish Type</th>
+                      <th class="py-3 px-2">Approx. Rate</th>
+                      <th class="py-3 pl-2 text-right">Coats</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-charcoal/10">
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Economy / Essential Emulsion</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;22 &ndash; &#8377;28</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">1P + 2C</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Premium Washable Emulsion</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;34 &ndash; &#8377;42</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">2P + 2C</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Luxury Royale / Silk / Velvet</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;48 &ndash; &#8377;64</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">2P + 2&ndash;3C</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Designer Texture &amp; Lime Plaster</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;95 &ndash; &#8377;185</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">Artisan Finish</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Table 2: Exterior Painting -->
+            <div class="print-break-avoid bg-white rounded-3xl p-6 sm:p-8 border border-bronze/15 shadow-sm">
+              <div class="flex items-center justify-between mb-4">
+                <h2 class="font-serif text-2xl font-bold text-charcoal">2. Exterior Painting</h2>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-bronze bg-linen px-3 py-1 rounded-full">&#8377; / sq. ft.</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                  <thead>
+                    <tr class="border-b border-charcoal/15 text-xs uppercase tracking-wider text-charcoal/60">
+                      <th class="py-3 pr-4">Finish Type</th>
+                      <th class="py-3 px-2">Approx. Rate</th>
+                      <th class="py-3 pl-2 text-right">Coats</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-charcoal/10">
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Standard Exterior Emulsion</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;26 &ndash; &#8377;34</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">1P + 2C</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Weatherproof / Elastomeric</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;38 &ndash; &#8377;52</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">1P + 2C</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Anti-Fungal &amp; Damp-Proof Shield</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;48 &ndash; &#8377;68</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">2P + 2C</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Exterior Texture (Apex Duracast)</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;75 &ndash; &#8377;130</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">Base + Top</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Table 3: Wood Polishing & Finishing -->
+            <div class="print-break-avoid bg-white rounded-3xl p-6 sm:p-8 border border-bronze/15 shadow-sm">
+              <div class="flex items-center justify-between mb-4">
+                <h2 class="font-serif text-2xl font-bold text-charcoal">3. Wood Polishing &amp; Finishing</h2>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-bronze bg-linen px-3 py-1 rounded-full">&#8377; / sq. ft.</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                  <thead>
+                    <tr class="border-b border-charcoal/15 text-xs uppercase tracking-wider text-charcoal/60">
+                      <th class="py-3 pr-4">Finish Type</th>
+                      <th class="py-3 px-2">Approx. Rate</th>
+                      <th class="py-3 pl-2 text-right">Notes</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-charcoal/10">
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">French / Spirit Polish</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;55 &ndash; &#8377;80</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">Classic Hand</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Melamine (Gloss / Matte)</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;95 &ndash; &#8377;140</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">Spray Finish</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">PU Polish (Interior / Exterior)</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;165 &ndash; &#8377;290</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">Italian Grade</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Duco Paint Finish</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;190 &ndash; &#8377;320</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">Smooth Opaque</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Table 4: Waterproofing & Surface Preparation -->
+            <div class="print-break-avoid bg-white rounded-3xl p-6 sm:p-8 border border-bronze/15 shadow-sm">
+              <div class="flex items-center justify-between mb-4">
+                <h2 class="font-serif text-2xl font-bold text-charcoal">4. Waterproofing &amp; Prep</h2>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-bronze bg-linen px-3 py-1 rounded-full">&#8377; / sq. ft.</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                  <thead>
+                    <tr class="border-b border-charcoal/15 text-xs uppercase tracking-wider text-charcoal/60">
+                      <th class="py-3 pr-4">Treatment</th>
+                      <th class="py-3 px-2">Approx. Rate</th>
+                      <th class="py-3 pl-2 text-right">Scope</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-charcoal/10">
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Crack Filling &amp; V-Groove Sealing</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;12 &ndash; &#8377;25</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">Per sq./rft</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Wall Putty (2-Coat) + Primer</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;16 &ndash; &#8377;24</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">Base Leveling</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Interior Damp-Proof Barrier</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;35 &ndash; &#8377;55</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">Seepage Wall</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Roof / Terrace Waterproofing</td>
+                      <td class="py-3.5 px-2 font-semibold text-bronze tabular-nums">&#8377;45 &ndash; &#8377;85</td>
+                      <td class="py-3.5 pl-2 text-right text-charcoal/65">Elastomeric</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Table 5: Building, Society & Commercial Contract Rates -->
+            <div class="print-break-avoid lg:col-span-2 bg-white rounded-3xl p-6 sm:p-8 border-2 border-bronze/25 shadow-md">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                <div>
+                  <h2 class="font-serif text-2xl font-bold text-charcoal">5. Building, Society &amp; Commercial Contract Rates</h2>
+                  <p class="text-xs text-charcoal/65 mt-1">Indicative INR ranges for bulk / full-building contracts (Housing Societies, Towers, Commercial Complexes, Schools, Hospitals &amp; Warehouses). Rates vary by building height, scaffolding needs, and surface condition.</p>
+                </div>
+                <span class="self-start sm:self-auto text-[11px] font-bold uppercase tracking-wider text-white bg-bronze-grad px-3.5 py-1.5 rounded-full">Bulk Projects &middot; &#8377; / sq. ft.</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                  <thead>
+                    <tr class="border-b border-charcoal/15 text-xs uppercase tracking-wider text-charcoal/60">
+                      <th class="py-3 pr-4">Contract Scope</th>
+                      <th class="py-3 px-3">Approx. Rate (&#8377; / sq. ft.)</th>
+                      <th class="py-3 pl-3 text-right">Typical System / Notes</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-charcoal/10">
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Full Building Exterior Repainting (Standard)</td>
+                      <td class="py-3.5 px-3 font-semibold text-bronze tabular-nums">&#8377;18 &ndash; &#8377;28</td>
+                      <td class="py-3.5 pl-3 text-right text-charcoal/65">Pressure wash + 1P + 2C Exterior</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Full Building Exterior (Weatherproof / Elastomeric)</td>
+                      <td class="py-3.5 px-3 font-semibold text-bronze tabular-nums">&#8377;30 &ndash; &#8377;48</td>
+                      <td class="py-3.5 pl-3 text-right text-charcoal/65">Crack-fill + Anti-fungal + Elastomeric</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Internal Common Areas &amp; Stairwells</td>
+                      <td class="py-3.5 px-3 font-semibold text-bronze tabular-nums">&#8377;16 &ndash; &#8377;26</td>
+                      <td class="py-3.5 pl-3 text-right text-charcoal/65">Washable emulsion / lobbies &amp; ducts</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Waterproofing &amp; Crack-Filling System (Per Sq. Ft.)</td>
+                      <td class="py-3.5 px-3 font-semibold text-bronze tabular-nums">&#8377;28 &ndash; &#8377;58</td>
+                      <td class="py-3.5 pl-3 text-right text-charcoal/65">External facade, parapet &amp; terrace</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3.5 pr-4 font-medium">Turnkey New Construction Painting</td>
+                      <td class="py-3.5 px-3 font-semibold text-bronze tabular-nums">&#8377;24 &ndash; &#8377;42</td>
+                      <td class="py-3.5 pl-3 text-right text-charcoal/65">Putty + Primer + 2&ndash;3 Coats complete</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Interactive Paint & Polish Cost Estimator -->
+          <div class="no-print bg-white rounded-[2rem] shadow-xl border border-bronze/15 overflow-hidden grid grid-cols-1 lg:grid-cols-12 mb-12">
+            <div class="lg:col-span-7 p-6 sm:p-10 space-y-8">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-bronze">Interactive Tool</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal mt-1">Instant Cost Estimator</h2>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-charcoal/60 mb-3">1. Select Service Type</label>
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+                  <button type="button" data-val="interior" class="est-svc-btn px-3 py-3 rounded-2xl text-xs font-semibold border border-bronze bg-bronze/10 text-charcoal transition-all">Interior Painting</button>
+                  <button type="button" data-val="exterior" class="est-svc-btn px-3 py-3 rounded-2xl text-xs font-semibold border border-charcoal/15 text-charcoal/70 hover:border-bronze transition-all">Exterior Painting</button>
+                  <button type="button" data-val="polishing" class="est-svc-btn px-3 py-3 rounded-2xl text-xs font-semibold border border-charcoal/15 text-charcoal/70 hover:border-bronze transition-all">Wood Polishing</button>
+                  <button type="button" data-val="combo" class="est-svc-btn px-3 py-3 rounded-2xl text-xs font-semibold border border-charcoal/15 text-charcoal/70 hover:border-bronze transition-all">Full Home Combo</button>
+                  <button type="button" data-val="building" class="est-svc-btn col-span-2 sm:col-span-1 px-3 py-3 rounded-2xl text-xs font-semibold border border-charcoal/15 text-charcoal/70 hover:border-bronze transition-all">Building / Society Contract</button>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <label for="estAreaSlider" class="text-xs font-bold uppercase tracking-wider text-charcoal/60">2. Carpet / Built-Up Area (Sq. Ft.)</label>
+                  <span class="text-lg font-bold text-charcoal tabular-nums"><span id="estAreaDisplay">1,200</span> sq. ft.</span>
+                </div>
+                <input type="range" id="estAreaSlider" min="300" max="100000" step="100" value="1200" class="purvaj-slider w-full">
+                <div class="mt-3 flex flex-wrap gap-2">
+                  <button type="button" data-area="550" class="est-bhk-btn px-3 py-1 rounded-full text-xs font-medium bg-linen text-charcoal hover:bg-bronze hover:text-white transition-colors">1 BHK</button>
+                  <button type="button" data-area="950" class="est-bhk-btn px-3 py-1 rounded-full text-xs font-medium bg-linen text-charcoal hover:bg-bronze hover:text-white transition-colors">2 BHK</button>
+                  <button type="button" data-area="1450" class="est-bhk-btn px-3 py-1 rounded-full text-xs font-medium bg-linen text-charcoal hover:bg-bronze hover:text-white transition-colors">3 BHK</button>
+                  <button type="button" data-area="3200" class="est-bhk-btn px-3 py-1 rounded-full text-xs font-medium bg-linen text-charcoal hover:bg-bronze hover:text-white transition-colors">Villa</button>
+                  <button type="button" data-area="15000" class="est-bhk-btn px-3 py-1 rounded-full text-xs font-medium bg-charcoal text-white hover:bg-bronze transition-colors">15k CHS</button>
+                  <button type="button" data-area="45000" class="est-bhk-btn px-3 py-1 rounded-full text-xs font-medium bg-charcoal text-white hover:bg-bronze transition-colors">45k Tower</button>
+                  <button type="button" data-area="100000" class="est-bhk-btn px-3 py-1 rounded-full text-xs font-medium bg-charcoal text-white hover:bg-bronze transition-colors">1L+ Complex</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label for="estCitySelect" class="block text-xs font-bold uppercase tracking-wider text-charcoal/60 mb-3">3. City / Region</label>
+                  <select id="estCitySelect" class="w-full px-4 py-3 rounded-2xl border border-charcoal/15 bg-alabaster text-sm font-medium text-charcoal focus:outline-none focus:border-bronze">
+                    <option value="pune">Pune (Main Branch)</option>
+                    <option value="mumbai">Mumbai / Thane / Navi Mumbai</option>
+                    <option value="nashik">Nashik</option>
+                    <option value="nagpur">Nagpur</option>
+                    <option value="other_mh">Other Maharashtra City</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="estTierSelect" class="block text-xs font-bold uppercase tracking-wider text-charcoal/60 mb-3">4. Finish Tier</label>
+                  <select id="estTierSelect" class="w-full px-4 py-3 rounded-2xl border border-charcoal/15 bg-alabaster text-sm font-medium text-charcoal focus:outline-none focus:border-bronze">
+                    <option value="essential">Essential (Durable Matte)</option>
+                    <option value="premium" selected>Premium (Washable Silk / Melamine)</option>
+                    <option value="luxury">Luxury Designer (Royale / PU / Lime)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 bg-charcoal text-white p-6 sm:p-10 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-bronze-light">Estimated Investment</span>
+                <div class="mt-3">
+                  <span id="estTotalRange" class="font-serif text-3xl sm:text-4xl font-bold text-white tabular-nums">&#8377;43,700 &ndash; &#8377;52,800</span>
+                </div>
+                <p class="text-xs text-white/60 mt-2">Indicative turnkey estimate incl. masking &amp; cleanup. Final quote after free site inspection.</p>
+
+                <!-- Prominent Pre-Work Variation Disclaimer -->
+                <div class="mt-4 p-3.5 rounded-2xl bg-white/10 border border-bronze-light/40 text-xs text-white/85 leading-relaxed">
+                  <strong class="text-bronze-light font-semibold">Note:</strong> The actual cost may vary depending on how much pre-work is needed (e.g., wall sanding, crack filling, dampness/seepage treatment, old paint scraping, putty leveling, primer coats, or wood surface stripping). A final, fixed quotation is provided after our free on-site inspection.
+                </div>
+
+                <div class="mt-6 space-y-3.5 text-sm border-t border-white/10 pt-5">
+                  <div class="flex justify-between">
+                    <span class="text-white/70">Estimated Materials</span>
+                    <span id="estMaterials" class="font-semibold tabular-nums">&#8377;27,840</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-white/70">Artisan Labor &amp; Prep</span>
+                    <span id="estLabor" class="font-semibold tabular-nums">&#8377;20,160</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-white/70">Estimated Timeline</span>
+                    <span id="estTimeline" class="font-semibold text-bronze-light">5 &ndash; 7 Days</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 space-y-3">
+                <button type="button" id="estApplyToForm" class="w-full bg-bronze-grad text-white font-semibold text-sm py-3.5 rounded-full shadow-lg hover:shadow-xl transition-all">
+                  Book Free Site Visit with This Estimate
+                </button>
+                <a id="estWhatsAppLink" href="https://wa.me/919850327043" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 border border-white/25 text-white font-semibold text-sm py-3 rounded-full hover:bg-white/10 transition-colors">
+                  Send Estimate via WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- What's Included & Terms -->
+          <div class="print-break-avoid grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-linen rounded-3xl p-7 border border-bronze/20">
+              <h3 class="font-serif text-xl font-bold text-charcoal mb-3">What&rsquo;s Included</h3>
+              <ul class="space-y-2 text-sm text-charcoal/80">
+                <li>&bull; Furniture, floor, and switchboard masking with protective drop sheets</li>
+                <li>&bull; Dust-free vacuum-assisted wall sanding and surface prep</li>
+                <li>&bull; On-site supervision &amp; post-work deep cleanup</li>
+                <li>&bull; Genuine sealed tins opened in front of the client</li>
+              </ul>
+            </div>
+            <div class="bg-white rounded-3xl p-7 border border-bronze/20">
+              <h3 class="font-serif text-xl font-bold text-charcoal mb-3">Terms &amp; Inspection Note</h3>
+              <ul class="space-y-2 text-sm text-charcoal/80">
+                <li>&bull; All rates above are approximate indicative rates in INR for Maharashtra.</li>
+                <li>&bull; Exact quotation depends on existing wall condition, dampness, and height.</li>
+                <li>&bull; GST and scaffolding (for high-rise exteriors) quoted separately if applicable.</li>
+                <li>&bull; Free laser measurement &amp; site visit available in Pune &amp; across Maharashtra.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- CHARCOAL FOOTER -->
+  <footer class="bg-charcoal text-white/75 pt-14 pb-24 sm:pb-10 border-t border-white/10 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3">
+            <svg class="w-11 h-8" aria-hidden="true"><use href="#purvaj-lotus"></use></svg>
+            <div class="leading-none">
+              <span class="block text-xl font-bold tracking-[0.22em] text-white">PURVAJ</span>
+              <span class="block text-[9px] font-semibold tracking-[0.2em] text-bronze-light uppercase mt-1">Painting &amp; Polishing Services</span>
+            </div>
+          </div>
+          <p class="text-xs text-white/60 mt-4 max-w-sm leading-relaxed">
+            Pune Main Branch serving homes, villas, and commercial spaces across Mumbai, Thane, Navi Mumbai, Nashik, Nagpur, Chhatrapati Sambhajinagar, Kolhapur, Satara &amp; Solapur.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Pages</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#home" data-route="home" class="route-link hover:text-bronze-light transition-colors">Home</a></li>
+            <li><a href="#projects" data-route="projects" class="route-link hover:text-bronze-light transition-colors">Projects Portfolio</a></li>
+            <li><a href="#ratesheet" data-route="ratesheet" class="route-link hover:text-bronze-light transition-colors">Rate Sheet &amp; Estimator</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Pune Main Branch</h4>
+          <ul class="space-y-2 text-xs">
+            <li>Shivane, Pune, Maharashtra 411023</li>
+            <li><a href="tel:+919850327043" class="hover:text-bronze-light">+91 98503 27043</a></li>
+            <li><a href="mailto:purvajservices@gmail.com" class="hover:text-bronze-light">purvajservices@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-white/50">
+        <span>&copy; 2026 PURVAJ Painting and Polishing Services. All rights reserved.</span>
+        <span class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+          <span>25+ Years Experience &middot; Pune &amp; Maharashtra</span>
+          <span class="hidden sm:inline text-white/25">|</span>
+          <span class="text-white/60">Designed &amp; Engineered by <strong class="text-bronze-light font-semibold tracking-wide">Shydek</strong></span>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp & Call Actions -->
+  <div id="floatingActions" class="fixed bottom-5 right-5 z-40 flex flex-col gap-3 no-print">
+    <a href="https://wa.me/919850327043" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="w-12 h-12 rounded-full bg-[#25D366] text-white shadow-xl flex items-center justify-center hover:scale-105 transition-transform">
+      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    </a>
+    <a href="tel:+919850327043" aria-label="Call Purvaj" class="w-12 h-12 rounded-full bg-charcoal text-white border border-bronze/40 shadow-xl flex items-center justify-center hover:bg-bronze-grad transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+    </a>
+  </div>
+
+  <!-- REUSABLE PROJECT DETAIL MODAL -->
+  <div id="appModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/70 backdrop-blur-sm no-print" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-alabaster rounded-3xl max-w-xl w-full p-7 sm:p-8 shadow-2xl border border-bronze/20 relative max-h-[88vh] overflow-y-auto">
+      <button type="button" id="modalCloseBtn" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-linen text-charcoal flex items-center justify-center hover:bg-bronze hover:text-white transition-colors" aria-label="Close modal">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <span id="modalEyebrow" class="text-xs font-bold uppercase tracking-[0.2em] text-bronze"></span>
+      <h3 id="modalTitle" class="font-serif text-2xl sm:text-3xl font-bold text-charcoal mt-1 pr-8"></h3>
+      <div id="modalBody" class="mt-5 space-y-4 text-sm text-charcoal/80 leading-relaxed"></div>
+      <div class="mt-7 pt-5 border-t border-charcoal/10 flex flex-wrap gap-3 justify-end">
+        <button type="button" id="modalActionBtn" class="bg-bronze-grad text-white text-xs font-semibold px-6 py-3 rounded-full shadow-md">Book Consultation</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATION SCRIPT: 3-Page Hash Routing, Portfolio, Estimator & Form -->
+  <!-- Shared Free Backend Config (edit crm/app/supabase-config.js once!) -->
+  <script src="./crm/supabase-config.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      // ---------- Supabase RPC (Cloudflare Free Mode) & Local CRM Fallback ----------
+      var RUNTIME_CFG = window.PURVAJ_CONFIG || {};
+      var CRM_INGEST_URL = (RUNTIME_CFG.crmIngestUrl || '').replace(/\/+$/, '');
+      var CRM_SITE_KEY = RUNTIME_CFG.siteKey || 'purvaj-services-live';
+      var SUPABASE_URL = (RUNTIME_CFG.supabaseUrl || '').replace(/\/+$/, '');
+      var SUPABASE_ANON_KEY = RUNTIME_CFG.supabaseAnonKey || '';
+      var hasSupabaseConfig =
+        Boolean(SUPABASE_URL && SUPABASE_ANON_KEY) &&
+        SUPABASE_URL !== 'YOUR_SUPABASE_URL' &&
+        SUPABASE_ANON_KEY !== 'YOUR_SUPABASE_ANON_KEY';
+
+      var ROUTES = ['home', 'projects', 'ratesheet'];
+      var currentRoute = 'home';
+
+      function formatINR(num) {
+        return '\u20B9' + Math.round(num).toLocaleString('en-IN');
+      }
+
+      // ---------- 3-Page Client-Side Hash Routing ----------
+      function navigateTo(route, scrollToContact) {
+        if (ROUTES.indexOf(route) === -1) route = 'home';
+        currentRoute = route;
+
+        document.querySelectorAll('.page-view').forEach(function (view) {
+          view.classList.remove('active-page');
+        });
+        var targetView = document.getElementById('page-' + route);
+        if (targetView) targetView.classList.add('active-page');
+
+        // Sync active navbar state
+        document.querySelectorAll('.nav-item').forEach(function (item) {
+          if (item.getAttribute('data-route') === route) {
+            item.classList.add('nav-link-active');
+          } else {
+            item.classList.remove('nav-link-active');
+          }
+        });
+
+        // Update URL hash without reload
+        if (window.location.hash !== '#' + route) {
+          history.replaceState(null, '', '#' + route);
+        }
+
+        // Scroll handling
+        if (scrollToContact && route === 'home') {
+          setTimeout(function () {
+            var el = document.getElementById('contact');
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+          }, 80);
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Trigger reveal observer for newly visible page
+        setTimeout(checkReveals, 80);
+      }
+
+      document.querySelectorAll('.route-link').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          var r = link.getAttribute('data-route');
+          navigateTo(r, false);
+          if (mobileMenu) {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      });
+
+      window.addEventListener('hashchange', function () {
+        var h = (window.location.hash || '#home').replace('#', '');
+        navigateTo(h, false);
+      });
+
+      document.getElementById('navBookBtn').addEventListener('click', function () {
+        navigateTo('home', true);
+      });
+      document.getElementById('mobileBookBtn').addEventListener('click', function () {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        navigateTo('home', true);
+      });
+      document.getElementById('projectsToContactBtn').addEventListener('click', function () {
+        navigateTo('home', true);
+      });
+      var homeContractQuoteBtn = document.getElementById('homeContractQuoteBtn');
+      if (homeContractQuoteBtn) {
+        homeContractQuoteBtn.addEventListener('click', function () {
+          var svc = document.getElementById('cfService');
+          if (svc) svc.value = 'Building / Housing Society Contract';
+          navigateTo('home', true);
+        });
+      }
+
+      // ---------- Mobile Menu ----------
+      var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      var mobileMenu = document.getElementById('mobileMenu');
+      mobileMenuBtn.addEventListener('click', function () {
+        var isHidden = mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+
+      // ---------- Scroll-Linked Hero Parallax ----------
+      var swatches = document.querySelectorAll('.swatch-strip');
+      var heroTitlePrimary = document.getElementById('heroTitlePrimary');
+      var heroTitleSecondary = document.getElementById('heroTitleSecondary');
+      var lastSwap = false;
+
+      window.addEventListener('scroll', function () {
+        if (currentRoute !== 'home') return;
+        var y = window.scrollY || 0;
+        if (y < 700) {
+          var enableParallax = window.innerWidth >= 768;
+          swatches.forEach(function (el) {
+            if (!enableParallax) {
+              el.style.transform = '';
+              return;
+            }
+            var speed = Number(el.getAttribute('data-speed') || 0);
+            el.style.transform = 'translateY(' + (y * speed * 0.008).toFixed(2) + 'px)';
+          });
+          var shouldSwap = y > 140;
+          if (shouldSwap !== lastSwap && heroTitlePrimary && heroTitleSecondary) {
+            lastSwap = shouldSwap;
+            if (shouldSwap) {
+              heroTitlePrimary.textContent = 'FINISHED TO LAST';
+              heroTitleSecondary.textContent = 'Pune Main Branch \u00B7 Across Maharashtra';
+            } else {
+              heroTitlePrimary.textContent = 'CRAFTED IN COLOR';
+              heroTitleSecondary.textContent = 'Finished to Last \u2014 Painting & Wood Polishing';
+            }
+          }
+        }
+      }, { passive: true });
+
+      // ---------- Scroll Reveal Observer ----------
+      function checkReveals() {
+        var els = document.querySelectorAll('#page-' + currentRoute + ' .reveal');
+        els.forEach(function (el) {
+          var rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight - 40) el.classList.add('visible');
+        });
+      }
+      window.addEventListener('scroll', checkReveals, { passive: true });
+
+      // ---------- Reusable Modal ----------
+      var appModal = document.getElementById('appModal');
+      var modalEyebrow = document.getElementById('modalEyebrow');
+      var modalTitle = document.getElementById('modalTitle');
+      var modalBody = document.getElementById('modalBody');
+
+      function openModal(eyebrow, title, paragraphs, listItems, imageSrc, imageAlt) {
+        modalEyebrow.textContent = eyebrow;
+        modalTitle.textContent = title;
+        while (modalBody.firstChild) modalBody.removeChild(modalBody.firstChild);
+
+        if (imageSrc) {
+          var imgWrap = document.createElement('div');
+          imgWrap.className = 'rounded-2xl overflow-hidden bg-charcoal/5 border border-bronze/15 flex items-center justify-center';
+          var img = document.createElement('img');
+          img.src = imageSrc;
+          img.alt = imageAlt || title;
+          img.className = 'w-full max-h-[26rem] object-contain';
+          imgWrap.appendChild(img);
+          modalBody.appendChild(imgWrap);
+        }
+
+        paragraphs.forEach(function (text) {
+          var p = document.createElement('p');
+          p.textContent = text;
+          modalBody.appendChild(p);
+        });
+        if (listItems && listItems.length) {
+          var ul = document.createElement('ul');
+          ul.className = 'space-y-2 pt-2';
+          listItems.forEach(function (item) {
+            var li = document.createElement('li');
+            li.className = 'flex items-start gap-2.5 text-sm';
+            var dot = document.createElement('span');
+            dot.className = 'w-1.5 h-1.5 rounded-full bg-bronze mt-2 shrink-0';
+            var span = document.createElement('span');
+            span.textContent = item;
+            li.appendChild(dot);
+            li.appendChild(span);
+            ul.appendChild(li);
+          });
+          modalBody.appendChild(ul);
+        }
+        appModal.classList.remove('hidden');
+      }
+
+      document.getElementById('modalCloseBtn').addEventListener('click', function () { appModal.classList.add('hidden'); });
+      appModal.addEventListener('click', function (e) { if (e.target === appModal) appModal.classList.add('hidden'); });
+      document.getElementById('modalActionBtn').addEventListener('click', function () {
+        appModal.classList.add('hidden');
+        navigateTo('home', true);
+      });
+
+      // ---------- Projects Portfolio ----------
+      var PROJECTS = [
+        {
+          title: 'Curved Ceiling & Archway Finish',
+          location: 'Pune · On-Site Work',
+          category: 'residential',
+          image: './assets/work/curved-ceiling-arch.jpg',
+          imageAlt: 'Multi-tier curved false ceiling and smooth matte interior wall finish with black-trimmed arch doorway',
+          color: '#CFC4B6',
+          area: 'Interior Ceiling & Walls',
+          duration: 'On-Site Execution',
+          finish: 'Smooth Matte Interior Emulsion & Archway Trim',
+          note: 'Real site photograph showcasing crisp multi-tier curved ceiling edges, even warm-white wall preparation, recessed lighting cutouts, and a precision-framed arched doorway.'
+        },
+        {
+          title: 'Arch Accent & Fluted Wood Paneling',
+          location: 'Pune · On-Site Work',
+          category: 'polishing',
+          image: './assets/work/arch-paneling-finish.jpg',
+          imageAlt: 'Two-tone curved arch accent wall and dark fluted wood paneling interior finish during final site coat',
+          color: '#9E6327',
+          area: 'Accent Wall & Paneling',
+          duration: 'On-Site Execution',
+          finish: 'Two-Tone Arch Coating & Dark Fluted Wood Finish',
+          note: 'Real site photograph captured during precision interior finishing—combining warm cream-and-espresso arch detailing with deep fluted wood paneling and smooth ceiling preparation.'
+        },
+        {
+          title: 'Wave-Layered Ceiling & Satin Finish',
+          location: 'Pune · On-Site Work',
+          category: 'texture',
+          image: './assets/work/wave-ceiling-finish.jpg',
+          imageAlt: 'Wave-layered sculptural false ceiling with recessed cove lighting and smooth satin wall coating',
+          color: '#8DA3B5',
+          area: 'Sculptural Ceiling & Feature Wall',
+          duration: 'On-Site Execution',
+          finish: 'Multi-Coat Putty Leveling & Satin Wall Finish',
+          note: 'Real site photograph highlighting sculptural wavy ceiling bands, seamless cove transitions, and shadow-free wall leveling tested under warm directional lighting.'
+        },
+        { title: 'Greenwood Heights CHS', location: 'Baner, Pune', category: 'building', color: '#2B333C', area: '68,000 sq. ft.', duration: '42 Days', finish: 'Full Exterior Weatherproof Repainting & Crack-Fill', note: 'Complete 3-wing housing society exterior repainting with swing-stage safety, damp-proof coating, and milestone-based billing.' },
+        { title: 'Sahyadri Commercial Plaza', location: 'Kothrud, Pune', category: 'building', color: '#4A5560', area: '42,500 sq. ft.', duration: '30 Days', finish: 'Common Area Washable Emulsion & Facade Shield', note: 'Multi-floor commercial complex stairwells, lobbies, and exterior elevation completed without disrupting office operations.' },
+        { title: 'Godavari Residency Tower', location: 'Nashik, Maharashtra', category: 'building', color: '#6E665C', area: '85,000 sq. ft.', duration: '55 Days', finish: 'Turnkey Elastomeric Exterior & Terrace Waterproofing', note: 'Full-building monsoon protection contract with written warranty and dedicated on-site supervisor.' },
+        { title: 'Skyline Penthouse', location: 'Baner, Pune', category: 'residential', color: '#CFC4B6', area: '2,800 sq. ft.', duration: '9 Days', finish: 'Royale Matte & Warm Taupe Accent', note: 'Full interior repaint completed cleanly ahead of grihapravesh.' },
+        { title: 'Heritage Teak Residence', location: 'Koregaon Park, Pune', category: 'polishing', color: '#9E6327', area: '14 Doors + Paneling', duration: '6 Days', finish: 'Italian Satin PU Wood Polish', note: 'Deep restoration of aged Burma teak retaining original natural grain.' },
+        { title: 'Mineral Lime Atelier', location: 'Bandra West, Mumbai', category: 'texture', color: '#8DA3B5', area: '920 sq. ft.', duration: '4 Days', finish: 'Hand-Troweled Venetian Lime Plaster', note: 'Coastal humidity-resistant mineral finish with soft cloud movement.' },
+        { title: 'Deccan Design Studio', location: 'Kothrud, Pune', category: 'commercial', color: '#93A396', area: '3,400 sq. ft.', duration: '10 Days', finish: 'Sage Mist Washable Silk & Micro-Cement', note: 'Executed during night shifts to maintain uninterrupted studio hours.' },
+        { title: 'Vineyard Estate Villa', location: 'Gangapur Road, Nashik', category: 'residential', color: '#BA7E6B', area: '4,100 sq. ft.', duration: '12 Days', finish: 'Elastomeric Exterior Shield & Damp Proof', note: 'Complete monsoon waterproofing paired with terracotta accent walls.' },
+        { title: 'Modern Duco Kitchen', location: 'Wakad, Pune', category: 'polishing', color: '#2B333C', area: '650 sq. ft. Veneer', duration: '5 Days', finish: 'High-Gloss Charcoal & Ivory Duco', note: 'Smooth spray-finish cabinetry achieved via full dust containment.' }
+      ];
+
+      function openProjectModal(proj) {
+        openModal('Project Case Study \u00B7 ' + proj.location, proj.title, [proj.note], [
+          'Finish System: ' + proj.finish,
+          'Area / Scope: ' + proj.area,
+          'Status / Timeline: ' + proj.duration,
+          'Category: ' + proj.category.toUpperCase()
+        ], proj.image || null, proj.imageAlt || proj.title);
+      }
+
+      document.querySelectorAll('.home-work-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          var idx = Number(card.getAttribute('data-project-idx'));
+          if (PROJECTS[idx]) openProjectModal(PROJECTS[idx]);
+        });
+      });
+
+      var portfolioGrid = document.getElementById('portfolioGrid');
+      function renderPortfolio(filter) {
+        while (portfolioGrid.firstChild) portfolioGrid.removeChild(portfolioGrid.firstChild);
+        var list = filter === 'all' ? PROJECTS : PROJECTS.filter(function (p) { return p.category === filter; });
+        list.forEach(function (proj) {
+          var card = document.createElement('article');
+          card.className = 'group bg-white rounded-3xl overflow-hidden border border-bronze/15 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all cursor-pointer flex flex-col';
+
+          var visual = document.createElement('div');
+          visual.className = proj.image
+            ? 'relative h-72 p-5 flex flex-col justify-between overflow-hidden bg-linen'
+            : 'h-48 p-5 flex flex-col justify-between';
+          visual.style.backgroundColor = proj.color;
+
+          if (proj.image) {
+            var img = document.createElement('img');
+            img.src = proj.image;
+            img.alt = proj.imageAlt || proj.title;
+            img.loading = 'lazy';
+            img.className = 'absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500';
+            visual.appendChild(img);
+            var scrim = document.createElement('div');
+            scrim.className = 'absolute inset-0 bg-gradient-to-t from-charcoal/70 via-charcoal/10 to-charcoal/20 pointer-events-none';
+            visual.appendChild(scrim);
+          }
+
+          var badgeRow = document.createElement('div');
+          badgeRow.className = 'relative z-10 flex items-center justify-between gap-2';
+
+          var badge = document.createElement('span');
+          badge.className = 'px-3 py-1 rounded-full bg-white/95 text-charcoal text-[10px] font-bold uppercase tracking-wider shadow-sm';
+          badge.textContent = proj.category;
+          badgeRow.appendChild(badge);
+
+          if (proj.image) {
+            var photoBadge = document.createElement('span');
+            photoBadge.className = 'px-3 py-1 rounded-full bg-bronze-grad text-white text-[10px] font-bold uppercase tracking-wider shadow-sm';
+            photoBadge.textContent = 'Site Photo';
+            badgeRow.appendChild(photoBadge);
+          }
+
+          var loc = document.createElement('span');
+          loc.className = 'relative z-10 text-xs font-semibold text-white/95 drop-shadow';
+          loc.textContent = proj.location;
+
+          visual.appendChild(badgeRow);
+          visual.appendChild(loc);
+
+          var body = document.createElement('div');
+          body.className = 'p-6 flex-1 flex flex-col justify-between';
+
+          var h3 = document.createElement('h3');
+          h3.className = 'font-serif text-xl font-bold text-charcoal';
+          h3.textContent = proj.title;
+
+          var finish = document.createElement('p');
+          finish.className = 'text-xs text-charcoal/70 mt-1.5';
+          finish.textContent = proj.finish;
+
+          var meta = document.createElement('div');
+          meta.className = 'mt-4 pt-3 border-t border-charcoal/10 flex justify-between text-xs font-semibold text-bronze';
+          var m1 = document.createElement('span');
+          m1.textContent = proj.area;
+          var m2 = document.createElement('span');
+          m2.textContent = proj.image ? 'View Photo \u2192' : 'View Scope \u2192';
+          meta.appendChild(m1);
+          meta.appendChild(m2);
+
+          body.appendChild(h3);
+          body.appendChild(finish);
+          body.appendChild(meta);
+          card.appendChild(visual);
+          card.appendChild(body);
+
+          card.addEventListener('click', function () {
+            openProjectModal(proj);
+          });
+          portfolioGrid.appendChild(card);
+        });
+      }
+
+      document.querySelectorAll('.pf-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.pf-btn').forEach(function (b) {
+            b.classList.remove('bg-charcoal', 'text-white');
+            b.classList.add('bg-white', 'text-charcoal', 'border', 'border-charcoal/15');
+          });
+          btn.classList.add('bg-charcoal', 'text-white');
+          btn.classList.remove('bg-white', 'text-charcoal', 'border', 'border-charcoal/15');
+          renderPortfolio(btn.getAttribute('data-filter'));
+        });
+      });
+      renderPortfolio('all');
+
+      // ---------- Before / After Draggable Slider ----------
+      var baSlider = document.getElementById('baSlider');
+      var baAfter = document.getElementById('baAfter');
+      var baHandle = document.getElementById('baHandle');
+      var isDraggingBA = false;
+
+      function setBA(pct) {
+        if (!baAfter || !baHandle || !baSlider) return;
+        var clamped = Math.max(5, Math.min(95, pct));
+        baAfter.style.clipPath = 'inset(0 0 0 ' + clamped + '%)';
+        baHandle.style.left = clamped + '%';
+        baSlider.setAttribute('aria-valuenow', String(Math.round(clamped)));
+      }
+      function updateFromEvent(clientX) {
+        if (!baSlider) return;
+        var rect = baSlider.getBoundingClientRect();
+        if (!rect.width) return;
+        setBA(((clientX - rect.left) / rect.width) * 100);
+      }
+
+      if (baSlider) {
+        baSlider.addEventListener('mousedown', function (e) { isDraggingBA = true; updateFromEvent(e.clientX); });
+        window.addEventListener('mouseup', function () { isDraggingBA = false; });
+        window.addEventListener('mousemove', function (e) { if (isDraggingBA) updateFromEvent(e.clientX); });
+        baSlider.addEventListener('touchstart', function (e) {
+          if (!e.touches || !e.touches.length) return;
+          isDraggingBA = true;
+          updateFromEvent(e.touches[0].clientX);
+        }, { passive: true });
+        window.addEventListener('touchend', function () { isDraggingBA = false; });
+        window.addEventListener('touchcancel', function () { isDraggingBA = false; });
+        window.addEventListener('touchmove', function (e) {
+          if (!isDraggingBA || !e.touches || !e.touches.length) return;
+          updateFromEvent(e.touches[0].clientX);
+        }, { passive: true });
+        baSlider.addEventListener('keydown', function (e) {
+          var curr = Number(baSlider.getAttribute('aria-valuenow') || 50);
+          if (e.key === 'ArrowLeft') { e.preventDefault(); setBA(curr - 5); }
+          if (e.key === 'ArrowRight') { e.preventDefault(); setBA(curr + 5); }
+        });
+      }
+
+      // ---------- Rate Sheet Interactive Estimator ----------
+      var estState = { service: 'interior', area: 1200, city: 'pune', tier: 'premium' };
+      var RATE_TABLE = {
+        interior: { essential: 28, premium: 40, luxury: 62 },
+        exterior: { essential: 32, premium: 46, luxury: 68 },
+        polishing: { essential: 55, premium: 85, luxury: 135 },
+        combo: { essential: 52, premium: 76, luxury: 115 },
+        building: { essential: 22, premium: 34, luxury: 46 }
+      };
+      var CITY_MULT = { pune: 1.0, mumbai: 1.18, nashik: 0.96, nagpur: 0.95, other_mh: 1.02 };
+
+      var estAreaSlider = document.getElementById('estAreaSlider');
+      var estAreaDisplay = document.getElementById('estAreaDisplay');
+      var estCitySelect = document.getElementById('estCitySelect');
+      var estTierSelect = document.getElementById('estTierSelect');
+      var estTotalRange = document.getElementById('estTotalRange');
+      var estMaterials = document.getElementById('estMaterials');
+      var estLabor = document.getElementById('estLabor');
+      var estTimeline = document.getElementById('estTimeline');
+      var estWhatsAppLink = document.getElementById('estWhatsAppLink');
+
+      function updateEstimator() {
+        var mid = estState.area * RATE_TABLE[estState.service][estState.tier] * CITY_MULT[estState.city];
+        var low = mid * 0.91;
+        var high = mid * 1.10;
+        var daysMin = estState.service === 'building'
+          ? Math.max(12, Math.round(estState.area / 1600))
+          : Math.max(3, Math.round(estState.area / 320) + (estState.service === 'combo' ? 3 : 1));
+
+        estAreaDisplay.textContent = estState.area.toLocaleString('en-IN');
+        estTotalRange.textContent = formatINR(low) + ' \u2013 ' + formatINR(high);
+        estMaterials.textContent = formatINR(mid * 0.58);
+        estLabor.textContent = formatINR(mid * 0.42);
+        estTimeline.textContent = daysMin + ' \u2013 ' + (daysMin + (estState.service === 'building' ? 10 : 2)) + ' Days';
+
+        var msg = 'Hello Purvaj Team, estimate from your Rate Sheet: ' + estState.service.toUpperCase() +
+          ', ' + estState.area.toLocaleString('en-IN') + ' sq.ft, ' + estState.tier + ' finish, ' + estState.city.toUpperCase() +
+          ' (Est: ' + formatINR(low) + ' - ' + formatINR(high) + '). Please schedule a free site visit.';
+        estWhatsAppLink.href = 'https://wa.me/919850327043?text=' + encodeURIComponent(msg);
+      }
+
+      var lastEstimatedRange = '';
+
+      document.querySelectorAll('.est-svc-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.est-svc-btn').forEach(function (b) {
+            b.classList.remove('border-bronze', 'bg-bronze/10', 'text-charcoal');
+            b.classList.add('border-charcoal/15', 'text-charcoal/70');
+          });
+          btn.classList.add('border-bronze', 'bg-bronze/10', 'text-charcoal');
+          btn.classList.remove('border-charcoal/15', 'text-charcoal/70');
+          estState.service = btn.getAttribute('data-val');
+          if (estState.service === 'building' && estState.area < 5000) {
+            estState.area = 15000;
+            estAreaSlider.value = '15000';
+          }
+          updateEstimator();
+        });
+      });
+
+      estAreaSlider.addEventListener('input', function () {
+        estState.area = Number(estAreaSlider.value) || 1200;
+        updateEstimator();
+      });
+
+      document.querySelectorAll('.est-bhk-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var a = Number(btn.getAttribute('data-area')) || 1200;
+          estState.area = a;
+          estAreaSlider.value = String(a);
+          updateEstimator();
+        });
+      });
+
+      estCitySelect.addEventListener('change', function () {
+        estState.city = estCitySelect.value;
+        updateEstimator();
+      });
+
+      estTierSelect.addEventListener('change', function () {
+        estState.tier = estTierSelect.value;
+        updateEstimator();
+      });
+
+      var printRateSheetBtn = document.getElementById('printRateSheetBtn');
+      if (printRateSheetBtn) {
+        printRateSheetBtn.addEventListener('click', function () {
+          window.print();
+        });
+      }
+
+      var estApplyToForm = document.getElementById('estApplyToForm');
+      if (estApplyToForm) {
+        estApplyToForm.addEventListener('click', function () {
+          var svcMap = {
+            interior: 'Interior Painting',
+            exterior: 'Exterior Painting',
+            polishing: 'Wood Polishing (PU/Melamine)',
+            combo: 'Full Home Combo',
+            building: 'Building / Housing Society Contract'
+          };
+          var cfService = document.getElementById('cfService');
+          var cfCity = document.getElementById('cfCity');
+          var cfMessage = document.getElementById('cfMessage');
+          if (cfService && svcMap[estState.service]) cfService.value = svcMap[estState.service];
+          if (cfCity) cfCity.value = estCitySelect.options[estCitySelect.selectedIndex].text;
+          lastEstimatedRange = estTotalRange.textContent.trim();
+          if (cfMessage) {
+            cfMessage.value = 'Estimate from website: ' + estState.area.toLocaleString('en-IN') + ' sq. ft., ' +
+              estState.tier + ' finish, approx ' + lastEstimatedRange + '.';
+          }
+          navigateTo('home', true);
+        });
+      }
+
+      updateEstimator();
+
+      // ---------- Contact Form Validation, Multi-Site CRM API & Confirmation ----------
+      var consultForm = document.getElementById('consultForm');
+      var cfError = document.getElementById('cfError');
+      var cfSuccess = document.getElementById('cfSuccess');
+      var submitBtn = consultForm.querySelector('button[type="submit"]');
+
+      consultForm.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        cfError.classList.add('hidden');
+        var name = document.getElementById('cfName').value.trim();
+        var rawPhone = document.getElementById('cfPhone').value.replace(/\D/g, '');
+        if (rawPhone.length === 12 && rawPhone.indexOf('91') === 0) rawPhone = rawPhone.slice(2);
+        else if (rawPhone.length === 11 && rawPhone.indexOf('0') === 0) rawPhone = rawPhone.slice(1);
+        var phone = rawPhone;
+        var city = document.getElementById('cfCity').value.trim();
+        var service = document.getElementById('cfService').value;
+        var preferredDate = document.getElementById('cfDate').value || null;
+        var message = document.getElementById('cfMessage').value.trim();
+        var honeypot = (document.getElementById('cfWebsite') || {}).value || '';
+
+        if (name.length < 2) {
+          cfError.textContent = 'Please enter a valid full name.';
+          cfError.classList.remove('hidden');
+          return;
+        }
+        if (!/^[6-9]\d{9}$/.test(phone)) {
+          cfError.textContent = 'Please enter a valid 10-digit Indian mobile number.';
+          cfError.classList.remove('hidden');
+          return;
+        }
+        if (city.length < 2) {
+          cfError.textContent = 'Please enter your city or area in Maharashtra.';
+          cfError.classList.remove('hidden');
+          return;
+        }
+
+        var referenceId = 'PVJ-' + Math.floor(100000 + Math.random() * 900000);
+        var payload = {
+          reference_id: referenceId,
+          full_name: name,
+          phone: phone,
+          city_area: city,
+          service_needed: service,
+          preferred_date: preferredDate,
+          message: message,
+          estimated_range: lastEstimatedRange || null,
+          source_page: window.location.href.slice(0, 240),
+          website: honeypot
+        };
+
+        var origBtnText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting Request...';
+
+        // Silent honeypot spam drop
+        if (honeypot.trim()) {
+          document.getElementById('cfConfirmName').textContent = name;
+          document.getElementById('cfConfirmCity').textContent = city;
+          document.getElementById('cfConfirmRef').textContent = referenceId;
+          consultForm.classList.add('hidden');
+          cfSuccess.classList.remove('hidden');
+          submitBtn.disabled = false;
+          submitBtn.textContent = origBtnText;
+          return;
+        }
+
+        try {
+          var savedRemotely = false;
+
+          // Primary Free Mode: Direct Supabase write-only RPC (no Node server needed!)
+          if (hasSupabaseConfig) {
+            var rpcRes = await fetch(SUPABASE_URL + '/rest/v1/rpc/submit_public_lead', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                apikey: SUPABASE_ANON_KEY
+              },
+              body: JSON.stringify({
+                p_site_key: CRM_SITE_KEY,
+                p_full_name: name,
+                p_phone: phone,
+                p_city_area: city,
+                p_service_needed: service,
+                p_preferred_date: preferredDate || null,
+                p_estimated_range: lastEstimatedRange || null,
+                p_message: message || null,
+                p_source_page: payload.source_page,
+                p_custom_fields: {}
+              })
+            });
+            if (!rpcRes.ok) {
+              var rpcErr = await rpcRes.json().catch(function () { return {}; });
+              throw new Error(rpcErr.message || 'Could not submit request to database.');
+            }
+            var rpcData = await rpcRes.json();
+            if (rpcData && rpcData.reference_id) referenceId = rpcData.reference_id;
+            savedRemotely = true;
+          }
+
+          var ingestEndpoint = !savedRemotely
+            ? (CRM_INGEST_URL
+                ? CRM_INGEST_URL + '/' + encodeURIComponent(CRM_SITE_KEY)
+                : (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+                  ? '/api/v1/ingest/' + encodeURIComponent(CRM_SITE_KEY)
+                  : '')
+            : '';
+
+          if (ingestEndpoint) {
+            try {
+              var apiRes = await fetch(ingestEndpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              });
+              if (apiRes.ok) {
+                var apiData = await apiRes.json();
+                if (apiData && apiData.reference_id) referenceId = apiData.reference_id;
+                savedRemotely = true;
+              } else if (CRM_INGEST_URL) {
+                var errBody = await apiRes.json().catch(function () { return {}; });
+                throw new Error(errBody.error || 'Server rejected the request.');
+              }
+            } catch (apiErr) {
+              if (CRM_INGEST_URL) throw apiErr;
+            }
+          }
+
+          if (!savedRemotely) {
+            // Safe local demo fallback when opened as a standalone static file without a backend
+            try {
+              var existing = JSON.parse(localStorage.getItem('purvaj_local_leads') || '[]');
+              existing.unshift(Object.assign({ created_at: new Date().toISOString(), status: 'new' }, payload));
+              localStorage.setItem('purvaj_local_leads', JSON.stringify(existing.slice(0, 50)));
+            } catch (_) {}
+          }
+
+          document.getElementById('cfConfirmName').textContent = name;
+          document.getElementById('cfConfirmCity').textContent = city;
+          document.getElementById('cfConfirmRef').textContent = referenceId;
+          consultForm.classList.add('hidden');
+          cfSuccess.classList.remove('hidden');
+          lastEstimatedRange = '';
+        } catch (err) {
+          cfError.textContent = (err && err.message)
+            ? err.message + ' Please try again or call +91 98503 27043.'
+            : 'Could not save your request right now. Please try again or call us directly.';
+          cfError.classList.remove('hidden');
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = origBtnText;
+        }
+      });
+
+      document.getElementById('cfResetBtn').addEventListener('click', function () {
+        consultForm.reset();
+        cfSuccess.classList.add('hidden');
+        consultForm.classList.remove('hidden');
+      });
+
+      // Initialize route on first load
+      var initialHash = (window.location.hash || '#home').replace('#', '');
+      navigateTo(initialHash, false);
+    })();
+  </script>
+</body>
+</html>
